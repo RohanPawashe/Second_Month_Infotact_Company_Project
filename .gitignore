@@ -1,0 +1,20 @@
+# ---- secrets (never push credentials) ----
+.env
+*.pem
+*.p8
+
+# ---- large data files (raw GPS pings stay local) ----
+data/
+*.csv
+*.csv.gz
+*.parquet
+
+# ---- python ----
+venv/
+.venv/
+__pycache__/
+
+# ---- editor / OS ----
+.vscode/
+.DS_Store
+Thumbs.db
