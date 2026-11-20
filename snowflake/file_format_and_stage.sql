@@ -1,5 +1,5 @@
 -- =====================================================
--- 02_file_format_and_stage.sql
+-- file_format_and_stage.sql
 -- GeoPulse 
 -- File formats + internal stages for raw data files
 -- =====================================================
@@ -21,7 +21,7 @@ CREATE OR REPLACE FILE FORMAT GEOPULSE_DB.RAW.FF_CSV
 
 -- Internal stage: raw ping files upload
 CREATE STAGE IF NOT EXISTS GEOPULSE_DB.RAW.PINGS_STAGE
-  FILE_FORMAT = GEOPULSE_DB.RAW.FF_PARQUETGEOPULSE_DB.RAW.PINGS_STAGEGEOPULSE_DB.RAW.PINGS_STAGE
+  FILE_FORMAT = GEOPULSE_DB.RAW.FF_PARQUET
   DIRECTORY = (ENABLE = TRUE)
   COMMENT = 'Raw GPS ping files (Parquet) from Member 1';
 
