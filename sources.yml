@@ -1,0 +1,13 @@
+version: 2
+
+sources:
+  - name: raw_stage
+    database: GEOPULSE_DB
+    schema: RAW_STAGE
+    tables:
+      - name: raw_gps_pings
+        description: "Raw simulated mobile GPS device pings loaded from Snowflake stage."
+      - name: raw_stores
+        description: "Retail coffee store target locations."
+      - name: raw_spatial_intersections
+        description: "PySpark Sedona spatial join outputs between pings and store buffers."
