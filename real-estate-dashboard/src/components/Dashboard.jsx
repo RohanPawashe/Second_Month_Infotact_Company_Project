@@ -1,3 +1,4 @@
+import Controlpanel from './Controlpanel'
 function Dashboard() {
   return (
     <main className="flex-1 bg-gray-100 p-6">
@@ -35,6 +36,9 @@ function Dashboard() {
         </div>
 
       </div>
+
+      <Controlpanel/>
+      
     </main>
   )
 }
