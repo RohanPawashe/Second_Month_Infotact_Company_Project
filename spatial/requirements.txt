@@ -1,0 +1,5 @@
+pyspark==3.5.0
+apache-sedona==1.7.1
+shapely
+pandas
+pyarrow
