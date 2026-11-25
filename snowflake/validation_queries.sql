@@ -1,3 +1,9 @@
+-- =====================================================
+-- validation_queries.sql
+-- GeoPulse
+-- Data quality + spatial sanity checks on STAGING tables
+-- =====================================================
+
 USE ROLE ACCOUNTADMIN;
 USE WAREHOUSE COMPUTE_WH;
 USE DATABASE GEOPULSE_DB;

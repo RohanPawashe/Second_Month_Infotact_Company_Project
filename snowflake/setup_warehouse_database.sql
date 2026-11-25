@@ -1,5 +1,5 @@
 -- =====================================================
--- 01_setup_warehouse_database.sql
+-- setup_warehouse_database.sql
 -- GeoPulse
 -- Warehouse, database, schemas and project role 
 -- =====================================================
