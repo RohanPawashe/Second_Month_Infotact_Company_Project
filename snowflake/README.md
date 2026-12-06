@@ -1,6 +1,6 @@
-# GeoPulse - Snowflake + Sedona (Member 2)
+# GeoPulse - Snowflake + Sedona 
 
-I'm Member 2 on GeoPulse and I handled the spatial part. Basically I loaded the
+On GeoPulse and I handled the spatial part. Basically I loaded the
 GPS pings and store locations into Snowflake with GEOGRAPHY columns, and then
 used Apache Sedona (PySpark) to draw a 500m catchment around each store and
 check which pings fall inside it.
