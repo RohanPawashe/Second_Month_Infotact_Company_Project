@@ -79,9 +79,13 @@ def compute_cannibalization_pairs(cell_demand: DataFrame) -> DataFrame:
     focal = cell_demand.alias("f")
     peer = cell_demand.alias("p")
 
-    cell_totals = cell_demand.groupBy("EVENT_DATE", "H3_INDEX_RES8").agg(
-        F.sum("CELL_ORDERS").alias("TOTAL_CELL_ORDERS"),
-        F.sum("CELL_REVENUE").alias("TOTAL_CELL_REVENUE"),
+    cell_totals = (
+        cell_demand.groupBy("EVENT_DATE", "H3_INDEX_RES8")
+        .agg(
+            F.sum("CELL_ORDERS").alias("TOTAL_CELL_ORDERS"),
+            F.sum("CELL_REVENUE").alias("TOTAL_CELL_REVENUE"),
+        )
+        .alias("t")
     )
 
     pairs_df = (
@@ -96,12 +100,15 @@ def compute_cannibalization_pairs(cell_demand: DataFrame) -> DataFrame:
         )
         .join(
             cell_totals,
-            on=["EVENT_DATE", "H3_INDEX_RES8"],
+            on=(
+                (F.col("f.EVENT_DATE") == F.col("t.EVENT_DATE"))
+                & (F.col("f.H3_INDEX_RES8") == F.col("t.H3_INDEX_RES8"))
+            ),
             how="inner",
         )
         .select(
-            F.col("EVENT_DATE"),
-            F.col("H3_INDEX_RES8"),
+            F.col("f.EVENT_DATE").alias("EVENT_DATE"),
+            F.col("f.H3_INDEX_RES8").alias("H3_INDEX_RES8"),
             F.col("f.STORE_ID").alias("STORE_ID"),
             F.col("f.BRAND_NAME").alias("STORE_BRAND"),
             F.col("p.STORE_ID").alias("COMPETITOR_OR_SISTER_STORE_ID"),
@@ -113,12 +120,12 @@ def compute_cannibalization_pairs(cell_demand: DataFrame) -> DataFrame:
             F.col("p.CELL_ORDERS").alias("PEER_ORDERS"),
             F.col("f.CELL_REVENUE").alias("FOCAL_REVENUE"),
             F.col("p.CELL_REVENUE").alias("PEER_REVENUE"),
-            F.col("TOTAL_CELL_ORDERS"),
-            F.col("TOTAL_CELL_REVENUE"),
+            F.col("t.TOTAL_CELL_ORDERS").alias("TOTAL_CELL_ORDERS"),
+            F.col("t.TOTAL_CELL_REVENUE").alias("TOTAL_CELL_REVENUE"),
             F.round(
                 F.when(
-                    F.col("TOTAL_CELL_REVENUE") > 0,
-                    F.col("p.CELL_REVENUE") / F.col("TOTAL_CELL_REVENUE"),
+                    F.col("t.TOTAL_CELL_REVENUE") > 0,
+                    F.col("p.CELL_REVENUE") / F.col("t.TOTAL_CELL_REVENUE"),
                 ).otherwise(F.lit(0.0)),
                 4,
             ).alias("PEER_REVENUE_SHARE"),
