@@ -602,3 +602,1491 @@ Runtime Error
 [0m19:22:19.323286 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x798d2d053a00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x798d1605bb90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x798d1605bf50>]}
 [0m19:22:19.323784 [debug] [MainThread]: Flushing usage events
 [0m19:22:20.182110 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:27:56.840369 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774677d75e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774679d83890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77467660fed0>]}
+
+
+============================== 19:27:56.843937 | 2da04563-b33f-43d7-9c7f-c6a891e32439 ==============================
+[0m19:27:56.843937 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:27:56.844695 [debug] [MainThread]: running dbt with arguments {'write_json': 'True', 'warn_error': 'None', 'indirect_selection': 'eager', 'printer_width': '80', 'target_path': 'None', 'log_format': 'default', 'cache_selected_only': 'False', 'maximum_seed_size_mib': '1', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'debug': 'False', 'introspect': 'True', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'empty': 'False', 'no_print': 'None', 'use_colors': 'True', 'profiles_dir': '/home/codespace/.dbt', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'log_cache_events': 'False', 'static_parser': 'True', 'version_check': 'True', 'invocation_command': 'dbt run --select fct_spatial_cannibalization', 'hints_enabled': 'True', 'quiet': 'False', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs'}
+[0m19:27:56.845177 [debug] [MainThread]: Tracking: tracking
+[0m19:27:57.553596 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:27:57.554302 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:27:57.554807 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:27:57.842164 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774661a6b490>]}
+[0m19:27:57.934352 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774677356470>]}
+[0m19:27:57.935904 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:27:58.126009 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m19:27:58.403070 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:27:58.403724 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:27:58.404148 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:27:58.419428 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774660537950>]}
+[0m19:27:58.639628 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:27:58.643491 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:27:58.659281 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:27:58.669576 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774660444aa0>]}
+[0m19:27:58.670187 [info ] [MainThread]: Found 1 model, 10 data tests, 1 source, 568 macros
+[0m19:27:58.671049 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7746604d91d0>]}
+[0m19:27:58.673197 [info ] [MainThread]: 
+[0m19:27:58.673829 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:27:58.674445 [info ] [MainThread]: 
+[0m19:27:58.675219 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:27:58.676462 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS'
+[0m19:27:58.699162 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS"
+[0m19:27:58.699867 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS: show terse schemas in database SPATIAL_ANALYTICS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS"} */
+[0m19:27:58.700570 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:28:00.881843 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 2.181 seconds
+[0m19:28:00.884725 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS, now list_SPATIAL_ANALYTICS_CORE)
+[0m19:28:00.898308 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:28:00.898796 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m19:28:01.084091 [debug] [ThreadPool]: SQL status: SUCCESS 1 in 0.185 seconds
+[0m19:28:01.090549 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:28:01.091031 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m19:28:01.251689 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.160 seconds
+[0m19:28:01.254333 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77466032be10>]}
+[0m19:28:01.257723 [debug] [Thread-2 (]: Began running node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:01.258468 [info ] [Thread-2 (]: 1 of 1 START sql incremental model CORE.fct_spatial_cannibalization ............ [RUN]
+[0m19:28:01.259330 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now model.spatial_cannibalization.fct_spatial_cannibalization)
+[0m19:28:01.259884 [debug] [Thread-2 (]: Began compiling node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:01.277370 [debug] [Thread-2 (]: Writing injected SQL for node "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:01.278511 [debug] [Thread-2 (]: Began executing node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:01.391840 [debug] [Thread-2 (]: Writing runtime sql for node "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:01.396101 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:01.396790 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: create transient table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    
+
+    
+    
+    
+    
+    as (select * from (
+            
+
+WITH source_pairs AS (
+
+    SELECT
+        EVENT_DATE::DATE AS EVENT_DATE,
+        H3_INDEX_RES8::VARCHAR AS H3_INDEX_RES8,
+        STORE_ID::VARCHAR AS STORE_ID,
+        STORE_BRAND::VARCHAR AS STORE_BRAND,
+        COMPETITOR_OR_SISTER_STORE_ID::VARCHAR AS COMPETITOR_OR_SISTER_STORE_ID,
+        PEER_BRAND::VARCHAR AS PEER_BRAND,
+        PEER_RELATIONSHIP::VARCHAR AS PEER_RELATIONSHIP,
+        COALESCE(FOCAL_ORDERS, 0)::FLOAT AS FOCAL_ORDERS,
+        COALESCE(PEER_ORDERS, 0)::FLOAT AS PEER_ORDERS,
+        COALESCE(FOCAL_REVENUE, 0)::FLOAT AS FOCAL_REVENUE,
+        COALESCE(PEER_REVENUE, 0)::FLOAT AS PEER_REVENUE,
+        COALESCE(TOTAL_CELL_ORDERS, 0)::FLOAT AS TOTAL_CELL_ORDERS,
+        COALESCE(TOTAL_CELL_REVENUE, 0)::FLOAT AS TOTAL_CELL_REVENUE,
+        COALESCE(PEER_REVENUE_SHARE, 0)::FLOAT AS PEER_REVENUE_SHARE,
+        COALESCE(CANNIBALIZATION_INTENSITY_INDEX, 0)::FLOAT AS CANNIBALIZATION_INTENSITY_INDEX,
+        PEER_RANK_IN_CELL::NUMBER AS PEER_RANK_IN_CELL
+    FROM SPATIAL_ANALYTICS.CORE.SPATIAL_CANNIBALIZATION_FACT
+
+    
+
+),
+
+enriched AS (
+
+    SELECT
+        EVENT_DATE,
+        H3_INDEX_RES8,
+        STORE_ID,
+        STORE_BRAND,
+        COMPETITOR_OR_SISTER_STORE_ID,
+        PEER_BRAND,
+        PEER_RELATIONSHIP,
+        FOCAL_ORDERS,
+        PEER_ORDERS,
+        FOCAL_REVENUE,
+        PEER_REVENUE,
+        TOTAL_CELL_ORDERS,
+        TOTAL_CELL_REVENUE,
+        PEER_REVENUE_SHARE,
+        CANNIBALIZATION_INTENSITY_INDEX,
+        PEER_RANK_IN_CELL,
+        CASE
+            WHEN PEER_RELATIONSHIP = 'SISTER_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.50 THEN 'HIGH_SISTER_CANNIBALIZATION'
+            WHEN PEER_RELATIONSHIP = 'SISTER_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.20 THEN 'MODERATE_SISTER_CANNIBALIZATION'
+            WHEN PEER_RELATIONSHIP = 'COMPETITOR_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.50 THEN 'HIGH_COMPETITOR_PRESSURE'
+            WHEN PEER_RELATIONSHIP = 'COMPETITOR_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.20 THEN 'MODERATE_COMPETITOR_PRESSURE'
+            ELSE 'LOW_OVERLAP'
+        END AS CANNIBALIZATION_SEVERITY_TIER,
+        CURRENT_TIMESTAMP() AS DBT_UPDATED_AT
+    FROM source_pairs
+
+)
+
+SELECT *
+FROM enriched
+        )
+        order by (
+            EVENT_DATE, H3_INDEX_RES8
+        )
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:28:03.598747 [debug] [Thread-2 (]: SQL status: SUCCESS 60003 in 2.201 seconds
+[0m19:28:03.599753 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:03.600548 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: alter table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization cluster by (EVENT_DATE, H3_INDEX_RES8)
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:28:04.011740 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.410 seconds
+[0m19:28:04.020943 [debug] [Thread-2 (]: Applying DROP to: SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp
+[0m19:28:04.030863 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:04.031430 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: drop view if exists SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:04.182720 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.151 seconds
+[0m19:28:04.208631 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '2da04563-b33f-43d7-9c7f-c6a891e32439', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7746604d6e10>]}
+[0m19:28:04.209499 [info ] [Thread-2 (]: 1 of 1 OK created sql incremental model CORE.fct_spatial_cannibalization ....... [[32mSUCCESS 1[0m in 2.95s]
+[0m19:28:04.210345 [debug] [Thread-2 (]: Finished running node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:04.212340 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:28:04.212770 [debug] [MainThread]: Connection 'model.spatial_cannibalization.fct_spatial_cannibalization' was left open.
+[0m19:28:04.213211 [debug] [MainThread]: On model.spatial_cannibalization.fct_spatial_cannibalization: Close
+[0m19:28:04.486099 [info ] [MainThread]: 
+[0m19:28:04.486817 [info ] [MainThread]: Finished running 1 incremental model in 0 hours 0 minutes and 5.81 seconds (5.81s).
+[0m19:28:04.487811 [debug] [MainThread]: Command end result
+[0m19:28:04.530617 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:28:04.532888 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:28:04.535041 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:28:04.543436 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m19:28:04.543870 [info ] [MainThread]: 
+[0m19:28:04.544505 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:28:04.545000 [info ] [MainThread]: 
+[0m19:28:04.545574 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m19:28:04.546772 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 7.829209, "process_in_blocks": "0", "process_kernel_time": 0.581102, "process_mem_max_rss": "277340", "process_out_blocks": "8344", "process_user_time": 5.027628}
+[0m19:28:04.547558 [debug] [MainThread]: Command `dbt run` succeeded at 19:28:04.547443 after 7.83 seconds
+[0m19:28:04.548043 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774660189c80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x77466036ac10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x774660a89630>]}
+[0m19:28:04.548573 [debug] [MainThread]: Flushing usage events
+[0m19:28:05.413441 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:28:09.495068 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72111f829e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72112177b890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72111dfa3ed0>]}
+
+
+============================== 19:28:09.498676 | bdf93a88-5fd2-4c66-b4d9-81a1cfc21128 ==============================
+[0m19:28:09.498676 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:28:09.499496 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'partial_parse': 'True', 'profiles_dir': '/home/codespace/.dbt', 'warn_error': 'None', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'static_parser': 'True', 'indirect_selection': 'eager', 'empty': 'None', 'no_print': 'None', 'invocation_command': 'dbt test --select fct_spatial_cannibalization', 'maximum_seed_size_mib': '1', 'use_experimental_parser': 'False', 'fail_fast': 'False', 'printer_width': '80', 'log_cache_events': 'False', 'log_format': 'default', 'target_path': 'None', 'cache_selected_only': 'False', 'use_colors': 'True', 'write_json': 'True', 'version_check': 'True', 'debug': 'False', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'quiet': 'False'}
+[0m19:28:09.499981 [debug] [MainThread]: Tracking: tracking
+[0m19:28:10.258874 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:28:10.259731 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:28:10.260352 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:28:10.574903 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bdf93a88-5fd2-4c66-b4d9-81a1cfc21128', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7211093d7490>]}
+[0m19:28:10.655926 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bdf93a88-5fd2-4c66-b4d9-81a1cfc21128', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x72111ed1e470>]}
+[0m19:28:10.657102 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:28:10.863369 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m19:28:11.045842 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:28:11.046404 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:28:11.046841 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:28:11.064002 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bdf93a88-5fd2-4c66-b4d9-81a1cfc21128', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x721103e17950>]}
+[0m19:28:11.264995 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:28:11.267369 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:28:11.281163 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:28:11.298963 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bdf93a88-5fd2-4c66-b4d9-81a1cfc21128', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x721103d52a80>]}
+[0m19:28:11.299602 [info ] [MainThread]: Found 1 model, 10 data tests, 1 source, 568 macros
+[0m19:28:11.300136 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bdf93a88-5fd2-4c66-b4d9-81a1cfc21128', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x721103c3d390>]}
+[0m19:28:11.302525 [info ] [MainThread]: 
+[0m19:28:11.303054 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:28:11.303567 [info ] [MainThread]: 
+[0m19:28:11.304313 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:28:11.305583 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS_CORE'
+[0m19:28:11.333021 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:28:11.333571 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m19:28:11.333994 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:28:13.208902 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 1.875 seconds
+[0m19:28:13.215689 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:28:13.216165 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m19:28:13.389064 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.172 seconds
+[0m19:28:13.391820 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bdf93a88-5fd2-4c66-b4d9-81a1cfc21128', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x721103df25b0>]}
+[0m19:28:13.395180 [debug] [Thread-4 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:28:13.395784 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:28:13.396313 [debug] [Thread-5 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:28:13.396794 [debug] [Thread-3 (]: Began running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:28:13.397317 [info ] [Thread-4 (]: 3 of 6 START test not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID  [RUN]
+[0m19:28:13.397991 [info ] [Thread-2 (]: 1 of 6 START test accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP  [RUN]
+[0m19:28:13.398619 [info ] [Thread-5 (]: 4 of 6 START test not_null_fct_spatial_cannibalization_EVENT_DATE .............. [RUN]
+[0m19:28:13.399189 [info ] [Thread-3 (]: 2 of 6 START test accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE  [RUN]
+[0m19:28:13.399997 [debug] [Thread-4 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0'
+[0m19:28:13.400608 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb)
+[0m19:28:13.401217 [debug] [Thread-5 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9'
+[0m19:28:13.401873 [debug] [Thread-3 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7'
+[0m19:28:13.402407 [debug] [Thread-4 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:28:13.403159 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:28:13.403726 [debug] [Thread-5 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:28:13.404607 [debug] [Thread-3 (]: Began compiling node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:28:13.436041 [debug] [Thread-4 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:28:13.459561 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:28:13.461119 [debug] [Thread-5 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:28:13.472756 [debug] [Thread-4 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:28:13.473640 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:28:13.478872 [debug] [Thread-3 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:28:13.484775 [debug] [Thread-5 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:28:13.507981 [debug] [Thread-4 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:28:13.509673 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:28:13.510507 [debug] [Thread-3 (]: Began executing node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:28:13.513852 [debug] [Thread-5 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:28:13.516398 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:28:13.519522 [debug] [Thread-3 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:28:13.521138 [debug] [Thread-4 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:28:13.522333 [debug] [Thread-5 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:28:13.522919 [debug] [Thread-2 (]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        CANNIBALIZATION_SEVERITY_TIER as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    group by CANNIBALIZATION_SEVERITY_TIER
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'HIGH_SISTER_CANNIBALIZATION','MODERATE_SISTER_CANNIBALIZATION','HIGH_COMPETITOR_PRESSURE','MODERATE_COMPETITOR_PRESSURE','LOW_OVERLAP'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"} */
+[0m19:28:13.524076 [debug] [Thread-3 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:28:13.524867 [debug] [Thread-4 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select COMPETITOR_OR_SISTER_STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where COMPETITOR_OR_SISTER_STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"} */
+[0m19:28:13.525743 [debug] [Thread-5 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select EVENT_DATE
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where EVENT_DATE is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"} */
+[0m19:28:13.529839 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m19:28:13.529099 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m19:28:13.528213 [debug] [Thread-3 (]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        PEER_RELATIONSHIP as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    group by PEER_RELATIONSHIP
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'SISTER_STORE','COMPETITOR_STORE'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"} */
+[0m19:28:13.530945 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m19:28:14.308270 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.778 seconds
+[0m19:28:14.319185 [error] [Thread-5 (]: 4 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_EVENT_DATE .............. [[31mFAIL 60003[0m in 0.92s]
+[0m19:28:14.320552 [debug] [Thread-5 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:28:14.321467 [debug] [Thread-5 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:28:14.322181 [info ] [Thread-5 (]: 5 of 6 START test not_null_fct_spatial_cannibalization_H3_INDEX_RES8 ........... [RUN]
+[0m19:28:14.322856 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9, now test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee)
+[0m19:28:14.323393 [debug] [Thread-5 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:28:14.331532 [debug] [Thread-5 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:28:14.332372 [debug] [Thread-5 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:28:14.334570 [debug] [Thread-5 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:28:14.335599 [debug] [Thread-5 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:28:14.336119 [debug] [Thread-5 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select H3_INDEX_RES8
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where H3_INDEX_RES8 is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"} */
+[0m19:28:14.521210 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.185 seconds
+[0m19:28:14.523782 [error] [Thread-5 (]: 5 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_H3_INDEX_RES8 ........... [[31mFAIL 60003[0m in 0.20s]
+[0m19:28:14.524657 [debug] [Thread-5 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:28:14.525193 [debug] [Thread-5 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:28:14.525800 [info ] [Thread-5 (]: 6 of 6 START test not_null_fct_spatial_cannibalization_STORE_ID ................ [RUN]
+[0m19:28:14.526437 [debug] [Thread-5 (]: Re-using an available connection from the pool (formerly test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee, now test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442)
+[0m19:28:14.526928 [debug] [Thread-5 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:28:14.536501 [debug] [Thread-5 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:28:14.537490 [debug] [Thread-5 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:28:14.541120 [debug] [Thread-5 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:28:14.542430 [debug] [Thread-5 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:28:14.542964 [debug] [Thread-5 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"} */
+[0m19:28:14.725844 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.182 seconds
+[0m19:28:14.728288 [error] [Thread-5 (]: 6 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_STORE_ID ................ [[31mFAIL 60003[0m in 0.20s]
+[0m19:28:14.729120 [debug] [Thread-5 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:28:14.902353 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.376 seconds
+[0m19:28:14.904842 [info ] [Thread-2 (]: 1 of 6 PASS accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP  [[32mPASS[0m in 1.50s]
+[0m19:28:14.905824 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:28:15.565821 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 2.037 seconds
+[0m19:28:15.569466 [error] [Thread-4 (]: 3 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID  [[31mFAIL 60003[0m in 2.17s]
+[0m19:28:15.570749 [debug] [Thread-4 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:28:15.604691 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 2.074 seconds
+[0m19:28:15.609017 [info ] [Thread-3 (]: 2 of 6 PASS accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE  [[32mPASS[0m in 2.21s]
+[0m19:28:15.610490 [debug] [Thread-3 (]: Finished running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:28:15.613373 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:28:15.614122 [debug] [MainThread]: Connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb' was left open.
+[0m19:28:15.614942 [debug] [MainThread]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb: Close
+[0m19:28:15.896909 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0' was left open.
+[0m19:28:15.897644 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0: Close
+[0m19:28:16.193113 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442' was left open.
+[0m19:28:16.194015 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442: Close
+[0m19:28:16.490372 [debug] [MainThread]: Connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7' was left open.
+[0m19:28:16.491023 [debug] [MainThread]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7: Close
+[0m19:28:16.782049 [info ] [MainThread]: 
+[0m19:28:16.782790 [info ] [MainThread]: Finished running 6 data tests in 0 hours 0 minutes and 5.48 seconds (5.48s).
+[0m19:28:16.784606 [debug] [MainThread]: Command end result
+[0m19:28:16.825838 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:28:16.828089 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:28:16.830300 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:28:16.840058 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m19:28:16.840739 [info ] [MainThread]: 
+[0m19:28:16.841547 [info ] [MainThread]: [31mCompleted with 4 errors, 0 partial successes, and 0 warnings:[0m
+[0m19:28:16.842218 [info ] [MainThread]: 
+[0m19:28:16.842930 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_EVENT_DATE (models/marts/schema.yml)
+[0m19:28:16.843660 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:28:16.844139 [info ] [MainThread]: 
+[0m19:28:16.845599 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibalization_EVENT_DATE.sql
+[0m19:28:16.846342 [info ] [MainThread]: 
+[0m19:28:16.847208 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_H3_INDEX_RES8 (models/marts/schema.yml)
+[0m19:28:16.848328 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:28:16.849173 [info ] [MainThread]: 
+[0m19:28:16.850027 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibalization_H3_INDEX_RES8.sql
+[0m19:28:16.850783 [info ] [MainThread]: 
+[0m19:28:16.851578 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_STORE_ID (models/marts/schema.yml)
+[0m19:28:16.852535 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:28:16.853404 [info ] [MainThread]: 
+[0m19:28:16.854292 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibalization_STORE_ID.sql
+[0m19:28:16.855018 [info ] [MainThread]: 
+[0m19:28:16.855887 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID (models/marts/schema.yml)
+[0m19:28:16.856712 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:28:16.857310 [info ] [MainThread]: 
+[0m19:28:16.858543 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibali_75d257a45e672be9075f95a5c6cc6dca.sql
+[0m19:28:16.859233 [info ] [MainThread]: 
+[0m19:28:16.859847 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=4 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m19:28:16.861472 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 7.573584, "process_in_blocks": "0", "process_kernel_time": 0.632903, "process_mem_max_rss": "284196", "process_out_blocks": "8440", "process_user_time": 5.027571}
+[0m19:28:16.862658 [debug] [MainThread]: Command `dbt test` failed at 19:28:16.862538 after 7.58 seconds
+[0m19:28:16.863178 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x721103bf9c10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7211009419c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x721100941c80>]}
+[0m19:28:16.863732 [debug] [MainThread]: Flushing usage events
+[0m19:28:17.694450 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:28:49.335507 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745f1365e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745f3393890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745efa03ed0>]}
+
+
+============================== 19:28:49.338999 | cc270795-cbe0-4811-867f-1ad008001482 ==============================
+[0m19:28:49.338999 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:28:49.339800 [debug] [MainThread]: running dbt with arguments {'profiles_dir': '/home/codespace/.dbt', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'fail_fast': 'False', 'version_check': 'True', 'partial_parse': 'True', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'False', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs', 'maximum_seed_size_mib': '1', 'log_cache_events': 'False', 'warn_error': 'None', 'use_colors': 'True', 'introspect': 'True', 'cache_selected_only': 'False', 'indirect_selection': 'eager', 'debug': 'False', 'printer_width': '80', 'invocation_command': 'dbt run --select fct_spatial_cannibalization', 'log_format': 'default', 'no_print': 'None', 'hints_enabled': 'True'}
+[0m19:28:49.340302 [debug] [MainThread]: Tracking: tracking
+[0m19:28:49.992793 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:28:49.993906 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:28:49.994971 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:28:50.397658 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745db013490>]}
+[0m19:28:50.478398 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745f094a470>]}
+[0m19:28:50.479583 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:28:50.666452 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m19:28:50.873595 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:28:50.874486 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:28:50.875819 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:28:50.900149 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d9a3f950>]}
+[0m19:28:51.243135 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:28:51.245634 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:28:51.265267 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:28:51.274686 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d9958aa0>]}
+[0m19:28:51.275285 [info ] [MainThread]: Found 1 model, 10 data tests, 1 source, 568 macros
+[0m19:28:51.275826 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d99d51d0>]}
+[0m19:28:51.277828 [info ] [MainThread]: 
+[0m19:28:51.278395 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:28:51.278880 [info ] [MainThread]: 
+[0m19:28:51.279664 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:28:51.280704 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS'
+[0m19:28:51.309165 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS"
+[0m19:28:51.309903 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS: show terse schemas in database SPATIAL_ANALYTICS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS"} */
+[0m19:28:51.310350 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:28:53.304150 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 1.994 seconds
+[0m19:28:53.306907 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS, now list_SPATIAL_ANALYTICS_CORE)
+[0m19:28:53.320173 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:28:53.320685 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m19:28:53.508318 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.187 seconds
+[0m19:28:53.514983 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:28:53.515530 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m19:28:53.676824 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.161 seconds
+[0m19:28:53.679619 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d9827e10>]}
+[0m19:28:53.682985 [debug] [Thread-2 (]: Began running node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:53.683735 [info ] [Thread-2 (]: 1 of 1 START sql incremental model CORE.fct_spatial_cannibalization ............ [RUN]
+[0m19:28:53.684447 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now model.spatial_cannibalization.fct_spatial_cannibalization)
+[0m19:28:53.684957 [debug] [Thread-2 (]: Began compiling node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:53.699811 [debug] [Thread-2 (]: Writing injected SQL for node "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:53.700618 [debug] [Thread-2 (]: Began executing node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:53.778330 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:53.779081 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: create or replace  temporary view SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp
+  
+  
+  
+  
+  as (
+    
+
+WITH source_pairs AS (
+
+    SELECT
+        EVENT_DATE::DATE AS EVENT_DATE,
+        H3_INDEX_RES8::VARCHAR AS H3_INDEX_RES8,
+        STORE_ID::VARCHAR AS STORE_ID,
+        STORE_BRAND::VARCHAR AS STORE_BRAND,
+        COMPETITOR_OR_SISTER_STORE_ID::VARCHAR AS COMPETITOR_OR_SISTER_STORE_ID,
+        PEER_BRAND::VARCHAR AS PEER_BRAND,
+        PEER_RELATIONSHIP::VARCHAR AS PEER_RELATIONSHIP,
+        COALESCE(FOCAL_ORDERS, 0)::FLOAT AS FOCAL_ORDERS,
+        COALESCE(PEER_ORDERS, 0)::FLOAT AS PEER_ORDERS,
+        COALESCE(FOCAL_REVENUE, 0)::FLOAT AS FOCAL_REVENUE,
+        COALESCE(PEER_REVENUE, 0)::FLOAT AS PEER_REVENUE,
+        COALESCE(TOTAL_CELL_ORDERS, 0)::FLOAT AS TOTAL_CELL_ORDERS,
+        COALESCE(TOTAL_CELL_REVENUE, 0)::FLOAT AS TOTAL_CELL_REVENUE,
+        COALESCE(PEER_REVENUE_SHARE, 0)::FLOAT AS PEER_REVENUE_SHARE,
+        COALESCE(CANNIBALIZATION_INTENSITY_INDEX, 0)::FLOAT AS CANNIBALIZATION_INTENSITY_INDEX,
+        PEER_RANK_IN_CELL::NUMBER AS PEER_RANK_IN_CELL
+    FROM SPATIAL_ANALYTICS.CORE.SPATIAL_CANNIBALIZATION_FACT
+
+    
+    WHERE EVENT_DATE >= (
+        SELECT COALESCE(DATEADD(day, -1, MAX(EVENT_DATE)), '1900-01-01'::DATE)
+        FROM SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    )
+    
+
+),
+
+enriched AS (
+
+    SELECT
+        EVENT_DATE,
+        H3_INDEX_RES8,
+        STORE_ID,
+        STORE_BRAND,
+        COMPETITOR_OR_SISTER_STORE_ID,
+        PEER_BRAND,
+        PEER_RELATIONSHIP,
+        FOCAL_ORDERS,
+        PEER_ORDERS,
+        FOCAL_REVENUE,
+        PEER_REVENUE,
+        TOTAL_CELL_ORDERS,
+        TOTAL_CELL_REVENUE,
+        PEER_REVENUE_SHARE,
+        CANNIBALIZATION_INTENSITY_INDEX,
+        PEER_RANK_IN_CELL,
+        CASE
+            WHEN PEER_RELATIONSHIP = 'SISTER_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.50 THEN 'HIGH_SISTER_CANNIBALIZATION'
+            WHEN PEER_RELATIONSHIP = 'SISTER_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.20 THEN 'MODERATE_SISTER_CANNIBALIZATION'
+            WHEN PEER_RELATIONSHIP = 'COMPETITOR_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.50 THEN 'HIGH_COMPETITOR_PRESSURE'
+            WHEN PEER_RELATIONSHIP = 'COMPETITOR_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.20 THEN 'MODERATE_COMPETITOR_PRESSURE'
+            ELSE 'LOW_OVERLAP'
+        END AS CANNIBALIZATION_SEVERITY_TIER,
+        CURRENT_TIMESTAMP() AS DBT_UPDATED_AT
+    FROM source_pairs
+
+)
+
+SELECT *
+FROM enriched
+  )
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:28:54.103520 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.324 seconds
+[0m19:28:54.111985 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:54.112539 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: describe table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:54.321890 [debug] [Thread-2 (]: SQL status: SUCCESS 18 in 0.209 seconds
+[0m19:28:54.325666 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:54.326197 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: describe table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:54.492911 [debug] [Thread-2 (]: SQL status: SUCCESS 18 in 0.166 seconds
+[0m19:28:54.515362 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:54.516015 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: describe table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:54.673918 [debug] [Thread-2 (]: SQL status: SUCCESS 18 in 0.157 seconds
+[0m19:28:54.677816 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:54.678393 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: describe table "SPATIAL_ANALYTICS"."CORE"."FCT_SPATIAL_CANNIBALIZATION"
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:54.835472 [debug] [Thread-2 (]: SQL status: SUCCESS 18 in 0.156 seconds
+[0m19:28:54.854690 [debug] [Thread-2 (]: 
+    In "SPATIAL_ANALYTICS"."CORE"."FCT_SPATIAL_CANNIBALIZATION":
+        Schema changed: False
+        Source columns not in target: []
+        Target columns not in source: []
+        New column types: []
+  
+[0m19:28:54.898264 [debug] [Thread-2 (]: Writing runtime sql for node "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:54.900590 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:54.901105 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: -- back compat for old kwarg name
+  
+  begin
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:28:55.074785 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.173 seconds
+[0m19:28:55.075427 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:55.075994 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: merge into SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization as DBT_INTERNAL_DEST
+        using SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp as DBT_INTERNAL_SOURCE
+        on (
+                    DBT_INTERNAL_SOURCE.EVENT_DATE = DBT_INTERNAL_DEST.EVENT_DATE
+                ) and (
+                    DBT_INTERNAL_SOURCE.H3_INDEX_RES8 = DBT_INTERNAL_DEST.H3_INDEX_RES8
+                ) and (
+                    DBT_INTERNAL_SOURCE.STORE_ID = DBT_INTERNAL_DEST.STORE_ID
+                ) and (
+                    DBT_INTERNAL_SOURCE.COMPETITOR_OR_SISTER_STORE_ID = DBT_INTERNAL_DEST.COMPETITOR_OR_SISTER_STORE_ID
+                )
+
+    
+    when matched then update set
+        "EVENT_DATE" = DBT_INTERNAL_SOURCE."EVENT_DATE","H3_INDEX_RES8" = DBT_INTERNAL_SOURCE."H3_INDEX_RES8","STORE_ID" = DBT_INTERNAL_SOURCE."STORE_ID","STORE_BRAND" = DBT_INTERNAL_SOURCE."STORE_BRAND","COMPETITOR_OR_SISTER_STORE_ID" = DBT_INTERNAL_SOURCE."COMPETITOR_OR_SISTER_STORE_ID","PEER_BRAND" = DBT_INTERNAL_SOURCE."PEER_BRAND","PEER_RELATIONSHIP" = DBT_INTERNAL_SOURCE."PEER_RELATIONSHIP","FOCAL_ORDERS" = DBT_INTERNAL_SOURCE."FOCAL_ORDERS","PEER_ORDERS" = DBT_INTERNAL_SOURCE."PEER_ORDERS","FOCAL_REVENUE" = DBT_INTERNAL_SOURCE."FOCAL_REVENUE","PEER_REVENUE" = DBT_INTERNAL_SOURCE."PEER_REVENUE","TOTAL_CELL_ORDERS" = DBT_INTERNAL_SOURCE."TOTAL_CELL_ORDERS","TOTAL_CELL_REVENUE" = DBT_INTERNAL_SOURCE."TOTAL_CELL_REVENUE","PEER_REVENUE_SHARE" = DBT_INTERNAL_SOURCE."PEER_REVENUE_SHARE","CANNIBALIZATION_INTENSITY_INDEX" = DBT_INTERNAL_SOURCE."CANNIBALIZATION_INTENSITY_INDEX","PEER_RANK_IN_CELL" = DBT_INTERNAL_SOURCE."PEER_RANK_IN_CELL","CANNIBALIZATION_SEVERITY_TIER" = DBT_INTERNAL_SOURCE."CANNIBALIZATION_SEVERITY_TIER","DBT_UPDATED_AT" = DBT_INTERNAL_SOURCE."DBT_UPDATED_AT"
+    
+
+    when not matched then insert
+        ("EVENT_DATE", "H3_INDEX_RES8", "STORE_ID", "STORE_BRAND", "COMPETITOR_OR_SISTER_STORE_ID", "PEER_BRAND", "PEER_RELATIONSHIP", "FOCAL_ORDERS", "PEER_ORDERS", "FOCAL_REVENUE", "PEER_REVENUE", "TOTAL_CELL_ORDERS", "TOTAL_CELL_REVENUE", "PEER_REVENUE_SHARE", "CANNIBALIZATION_INTENSITY_INDEX", "PEER_RANK_IN_CELL", "CANNIBALIZATION_SEVERITY_TIER", "DBT_UPDATED_AT")
+    values
+        ("EVENT_DATE", "H3_INDEX_RES8", "STORE_ID", "STORE_BRAND", "COMPETITOR_OR_SISTER_STORE_ID", "PEER_BRAND", "PEER_RELATIONSHIP", "FOCAL_ORDERS", "PEER_ORDERS", "FOCAL_REVENUE", "PEER_REVENUE", "TOTAL_CELL_ORDERS", "TOTAL_CELL_REVENUE", "PEER_REVENUE_SHARE", "CANNIBALIZATION_INTENSITY_INDEX", "PEER_RANK_IN_CELL", "CANNIBALIZATION_SEVERITY_TIER", "DBT_UPDATED_AT")
+
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:28:55.920828 [debug] [Thread-2 (]: SQL status: SUCCESS 0 in 0.844 seconds
+[0m19:28:55.921843 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:55.922943 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: COMMIT
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:56.113575 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.190 seconds
+[0m19:28:56.122891 [debug] [Thread-2 (]: Applying DROP to: SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp
+[0m19:28:56.135615 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:28:56.136501 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: drop view if exists SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:28:56.343389 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.206 seconds
+[0m19:28:56.398409 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'cc270795-cbe0-4811-867f-1ad008001482', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d99d3350>]}
+[0m19:28:56.399601 [info ] [Thread-2 (]: 1 of 1 OK created sql incremental model CORE.fct_spatial_cannibalization ....... [[32mSUCCESS 0[0m in 2.71s]
+[0m19:28:56.401019 [debug] [Thread-2 (]: Finished running node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:28:56.403849 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:28:56.404349 [debug] [MainThread]: Connection 'model.spatial_cannibalization.fct_spatial_cannibalization' was left open.
+[0m19:28:56.404955 [debug] [MainThread]: On model.spatial_cannibalization.fct_spatial_cannibalization: Close
+[0m19:28:56.691931 [info ] [MainThread]: 
+[0m19:28:56.692663 [info ] [MainThread]: Finished running 1 incremental model in 0 hours 0 minutes and 5.41 seconds (5.41s).
+[0m19:28:56.693684 [debug] [MainThread]: Command end result
+[0m19:28:56.753581 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:28:56.756010 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:28:56.758218 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:28:56.766671 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m19:28:56.767111 [info ] [MainThread]: 
+[0m19:28:56.767757 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:28:56.768288 [info ] [MainThread]: 
+[0m19:28:56.768832 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m19:28:56.770104 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 7.5780196, "process_in_blocks": "0", "process_kernel_time": 0.577041, "process_mem_max_rss": "277444", "process_out_blocks": "8344", "process_user_time": 5.177535}
+[0m19:28:56.771357 [debug] [MainThread]: Command `dbt run` succeeded at 19:28:56.771165 after 7.58 seconds
+[0m19:28:56.772058 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d86b47e0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d866fe30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7745d866f930>]}
+[0m19:28:56.772769 [debug] [MainThread]: Flushing usage events
+[0m19:28:57.620324 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:29:01.782158 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d998ed45e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9990d73890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d998d3dfed0>]}
+
+
+============================== 19:29:01.786177 | 79a3835e-867a-452f-9a80-43b5612ef75b ==============================
+[0m19:29:01.786177 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:29:01.787607 [debug] [MainThread]: running dbt with arguments {'introspect': 'True', 'partial_parse': 'True', 'static_parser': 'True', 'no_print': 'None', 'use_colors': 'True', 'hints_enabled': 'True', 'warn_error': 'None', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/home/codespace/.dbt', 'cache_selected_only': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'invocation_command': 'dbt test --select fct_spatial_cannibalization', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs', 'write_json': 'True', 'fail_fast': 'False', 'printer_width': '80', 'log_format': 'default', 'send_anonymous_usage_stats': 'True', 'indirect_selection': 'eager', 'maximum_seed_size_mib': '1', 'debug': 'False', 'quiet': 'False', 'target_path': 'None', 'log_cache_events': 'False', 'version_check': 'True'}
+[0m19:29:01.788411 [debug] [MainThread]: Tracking: tracking
+[0m19:29:02.468461 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:29:02.469225 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:29:02.469762 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:29:02.737228 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '79a3835e-867a-452f-9a80-43b5612ef75b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d997c9e7490>]}
+[0m19:29:02.828410 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '79a3835e-867a-452f-9a80-43b5612ef75b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d998e32e470>]}
+[0m19:29:02.829595 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:29:03.008399 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m19:29:03.169486 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:29:03.170009 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:29:03.170473 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:29:03.180920 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '79a3835e-867a-452f-9a80-43b5612ef75b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9977327950>]}
+[0m19:29:03.346149 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:29:03.348498 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:29:03.364122 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:29:03.381483 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '79a3835e-867a-452f-9a80-43b5612ef75b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d997726aa80>]}
+[0m19:29:03.382031 [info ] [MainThread]: Found 1 model, 10 data tests, 1 source, 568 macros
+[0m19:29:03.382610 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '79a3835e-867a-452f-9a80-43b5612ef75b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9977159390>]}
+[0m19:29:03.384866 [info ] [MainThread]: 
+[0m19:29:03.385439 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:29:03.385913 [info ] [MainThread]: 
+[0m19:29:03.386679 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:29:03.387827 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS_CORE'
+[0m19:29:03.413376 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:29:03.413895 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m19:29:03.414361 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:29:05.401847 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 1.987 seconds
+[0m19:29:05.408740 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:29:05.409309 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m19:29:05.574913 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.165 seconds
+[0m19:29:05.577746 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '79a3835e-867a-452f-9a80-43b5612ef75b', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d997710e5b0>]}
+[0m19:29:05.581210 [debug] [Thread-5 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:29:05.582882 [debug] [Thread-3 (]: Began running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:29:05.582411 [info ] [Thread-5 (]: 4 of 6 START test not_null_fct_spatial_cannibalization_EVENT_DATE .............. [RUN]
+[0m19:29:05.581886 [debug] [Thread-4 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:29:05.583454 [info ] [Thread-3 (]: 2 of 6 START test accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE  [RUN]
+[0m19:29:05.584453 [debug] [Thread-5 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9'
+[0m19:29:05.584987 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:29:05.585532 [info ] [Thread-4 (]: 3 of 6 START test not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID  [RUN]
+[0m19:29:05.586295 [debug] [Thread-3 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7'
+[0m19:29:05.586868 [debug] [Thread-5 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:29:05.587433 [info ] [Thread-2 (]: 1 of 6 START test accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP  [RUN]
+[0m19:29:05.588171 [debug] [Thread-4 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0'
+[0m19:29:05.588822 [debug] [Thread-3 (]: Began compiling node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:29:05.600778 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb)
+[0m19:29:05.615309 [debug] [Thread-4 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:29:05.632998 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:29:05.639038 [debug] [Thread-5 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:29:05.685987 [debug] [Thread-4 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:29:05.707381 [debug] [Thread-3 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:29:05.708289 [debug] [Thread-5 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:29:05.721534 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:29:05.722483 [debug] [Thread-4 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:29:05.723146 [debug] [Thread-3 (]: Began executing node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:29:05.744595 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:29:05.751181 [debug] [Thread-5 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:29:05.753985 [debug] [Thread-4 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:29:05.757298 [debug] [Thread-3 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:29:05.759845 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:29:05.760962 [debug] [Thread-5 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:29:05.762084 [debug] [Thread-4 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:29:05.763321 [debug] [Thread-3 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:29:05.764171 [debug] [Thread-5 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select EVENT_DATE
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where EVENT_DATE is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"} */
+[0m19:29:05.765134 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:29:05.765739 [debug] [Thread-4 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select COMPETITOR_OR_SISTER_STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where COMPETITOR_OR_SISTER_STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"} */
+[0m19:29:05.766358 [debug] [Thread-3 (]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        PEER_RELATIONSHIP as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    group by PEER_RELATIONSHIP
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'SISTER_STORE','COMPETITOR_STORE'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"} */
+[0m19:29:05.766889 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m19:29:05.767517 [debug] [Thread-2 (]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        CANNIBALIZATION_SEVERITY_TIER as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    group by CANNIBALIZATION_SEVERITY_TIER
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'HIGH_SISTER_CANNIBALIZATION','MODERATE_SISTER_CANNIBALIZATION','HIGH_COMPETITOR_PRESSURE','MODERATE_COMPETITOR_PRESSURE','LOW_OVERLAP'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"} */
+[0m19:29:05.768089 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m19:29:05.768638 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m19:29:05.942804 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.173 seconds
+[0m19:29:05.953721 [info ] [Thread-2 (]: 1 of 6 PASS accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP  [[32mPASS[0m in 0.35s]
+[0m19:29:05.954644 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:29:05.955287 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:29:05.955891 [info ] [Thread-2 (]: 5 of 6 START test not_null_fct_spatial_cannibalization_H3_INDEX_RES8 ........... [RUN]
+[0m19:29:05.956594 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb, now test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee)
+[0m19:29:05.957100 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:29:05.965233 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:29:05.966053 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:29:05.968341 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:29:05.969384 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:29:05.969919 [debug] [Thread-2 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select H3_INDEX_RES8
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where H3_INDEX_RES8 is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"} */
+[0m19:29:06.155352 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.185 seconds
+[0m19:29:06.162827 [error] [Thread-2 (]: 5 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_H3_INDEX_RES8 ........... [[31mFAIL 60003[0m in 0.21s]
+[0m19:29:06.163862 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:29:06.164587 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:29:06.165236 [info ] [Thread-2 (]: 6 of 6 START test not_null_fct_spatial_cannibalization_STORE_ID ................ [RUN]
+[0m19:29:06.166132 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee, now test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442)
+[0m19:29:06.166818 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:29:06.175853 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:29:06.176681 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:29:06.178925 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:29:06.179943 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:29:06.180514 [debug] [Thread-2 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"} */
+[0m19:29:06.346391 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.165 seconds
+[0m19:29:06.348803 [error] [Thread-2 (]: 6 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_STORE_ID ................ [[31mFAIL 60003[0m in 0.18s]
+[0m19:29:06.349718 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:29:06.553747 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 0.787 seconds
+[0m19:29:06.556164 [error] [Thread-5 (]: 4 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_EVENT_DATE .............. [[31mFAIL 60003[0m in 0.97s]
+[0m19:29:06.557031 [debug] [Thread-5 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:29:07.959744 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 2.192 seconds
+[0m19:29:07.962886 [error] [Thread-4 (]: 3 of 6 FAIL 60003 not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID  [[31mFAIL 60003[0m in 2.37s]
+[0m19:29:07.963920 [debug] [Thread-4 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:29:08.020721 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 2.252 seconds
+[0m19:29:08.023107 [info ] [Thread-3 (]: 2 of 6 PASS accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE  [[32mPASS[0m in 2.44s]
+[0m19:29:08.023985 [debug] [Thread-3 (]: Finished running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:29:08.026030 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:29:08.026495 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442' was left open.
+[0m19:29:08.026914 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442: Close
+[0m19:29:08.304861 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9' was left open.
+[0m19:29:08.305482 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9: Close
+[0m19:29:08.600795 [debug] [MainThread]: Connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7' was left open.
+[0m19:29:08.601491 [debug] [MainThread]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7: Close
+[0m19:29:08.902000 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0' was left open.
+[0m19:29:08.902642 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0: Close
+[0m19:29:09.190980 [info ] [MainThread]: 
+[0m19:29:09.192484 [info ] [MainThread]: Finished running 6 data tests in 0 hours 0 minutes and 5.80 seconds (5.80s).
+[0m19:29:09.194732 [debug] [MainThread]: Command end result
+[0m19:29:09.268207 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:29:09.271508 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:29:09.275223 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:29:09.292086 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m19:29:09.292644 [info ] [MainThread]: 
+[0m19:29:09.293272 [info ] [MainThread]: [31mCompleted with 4 errors, 0 partial successes, and 0 warnings:[0m
+[0m19:29:09.293816 [info ] [MainThread]: 
+[0m19:29:09.294540 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_H3_INDEX_RES8 (models/marts/schema.yml)
+[0m19:29:09.295395 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:29:09.296093 [info ] [MainThread]: 
+[0m19:29:09.296960 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibalization_H3_INDEX_RES8.sql
+[0m19:29:09.297660 [info ] [MainThread]: 
+[0m19:29:09.298592 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_STORE_ID (models/marts/schema.yml)
+[0m19:29:09.299533 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:29:09.300989 [info ] [MainThread]: 
+[0m19:29:09.302234 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibalization_STORE_ID.sql
+[0m19:29:09.304673 [info ] [MainThread]: 
+[0m19:29:09.305545 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_EVENT_DATE (models/marts/schema.yml)
+[0m19:29:09.306828 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:29:09.308185 [info ] [MainThread]: 
+[0m19:29:09.309508 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibalization_EVENT_DATE.sql
+[0m19:29:09.310694 [info ] [MainThread]: 
+[0m19:29:09.311604 [error] [MainThread]: [[31mERROR[0m]: in test not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID (models/marts/schema.yml)
+[0m19:29:09.312226 [error] [MainThread]:   Got 60003 results, configured to fail if != 0
+[0m19:29:09.312854 [info ] [MainThread]: 
+[0m19:29:09.313475 [info ] [MainThread]:   compiled code at target/compiled/spatial_cannibalization/models/marts/schema.yml/not_null_fct_spatial_cannibali_75d257a45e672be9075f95a5c6cc6dca.sql
+[0m19:29:09.314039 [info ] [MainThread]: 
+[0m19:29:09.314905 [info ] [MainThread]: Done. PASS=2 WARN=0 ERROR=4 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m19:29:09.316813 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": false, "command_wall_clock_time": 7.6854544, "process_in_blocks": "0", "process_kernel_time": 0.653099, "process_mem_max_rss": "284428", "process_out_blocks": "8448", "process_user_time": 5.09497}
+[0m19:29:09.317687 [debug] [MainThread]: Command `dbt test` failed at 19:29:09.317568 after 7.69 seconds
+[0m19:29:09.318360 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9976f177d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d99746819c0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7d9974681c80>]}
+[0m19:29:09.318851 [debug] [MainThread]: Flushing usage events
+[0m19:29:10.176542 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:33:54.548629 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab63589e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab654db890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab61cfbed0>]}
+
+
+============================== 19:33:54.552799 | 082218c1-d1a6-4fd1-aa6a-ca54630860c5 ==============================
+[0m19:33:54.552799 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:33:54.553621 [debug] [MainThread]: running dbt with arguments {'target_path': 'None', 'introspect': 'True', 'invocation_command': 'dbt run --full-refresh --select fct_spatial_cannibalization', 'log_format': 'default', 'fail_fast': 'False', 'log_cache_events': 'False', 'warn_error': 'None', 'use_experimental_parser': 'False', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'debug': 'False', 'write_json': 'True', 'indirect_selection': 'eager', 'no_print': 'None', 'hints_enabled': 'True', 'partial_parse': 'True', 'quiet': 'False', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs', 'empty': 'False', 'maximum_seed_size_mib': '1', 'printer_width': '80', 'profiles_dir': '/home/codespace/.dbt'}
+[0m19:33:54.554110 [debug] [MainThread]: Tracking: tracking
+[0m19:33:55.205439 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:33:55.206094 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:33:55.206709 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:33:55.510445 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab4d13b490>]}
+[0m19:33:55.591590 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab62a7e470>]}
+[0m19:33:55.593181 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:33:55.916549 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m19:33:56.416302 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:33:56.416920 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:33:56.417395 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:33:56.428484 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab47c0b950>]}
+[0m19:33:56.638235 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:33:56.642309 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:33:56.659802 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:33:56.671165 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab47b18aa0>]}
+[0m19:33:56.672061 [info ] [MainThread]: Found 1 model, 10 data tests, 1 source, 568 macros
+[0m19:33:56.672754 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab47bad1d0>]}
+[0m19:33:56.674836 [info ] [MainThread]: 
+[0m19:33:56.675433 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:33:56.675948 [info ] [MainThread]: 
+[0m19:33:56.676710 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:33:56.677845 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS'
+[0m19:33:56.696916 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS"
+[0m19:33:56.697442 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS: show terse schemas in database SPATIAL_ANALYTICS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS"} */
+[0m19:33:56.697868 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:33:59.325721 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 2.628 seconds
+[0m19:33:59.328511 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS, now list_SPATIAL_ANALYTICS_CORE)
+[0m19:33:59.341749 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:33:59.342283 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m19:33:59.697865 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.355 seconds
+[0m19:33:59.704409 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:33:59.704905 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m19:33:59.869359 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.164 seconds
+[0m19:33:59.871962 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab47bffe10>]}
+[0m19:33:59.875317 [debug] [Thread-2 (]: Began running node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:33:59.875984 [info ] [Thread-2 (]: 1 of 1 START sql incremental model CORE.fct_spatial_cannibalization ............ [RUN]
+[0m19:33:59.876687 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now model.spatial_cannibalization.fct_spatial_cannibalization)
+[0m19:33:59.877175 [debug] [Thread-2 (]: Began compiling node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:33:59.891893 [debug] [Thread-2 (]: Writing injected SQL for node "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:33:59.892804 [debug] [Thread-2 (]: Began executing node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:33:59.990193 [debug] [Thread-2 (]: Writing runtime sql for node "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:33:59.993053 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:33:59.993732 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: create or replace transient table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    
+
+    
+    
+    
+    
+    as (select * from (
+            
+
+WITH source_pairs AS (
+
+    SELECT
+        EVENT_DATE::DATE AS EVENT_DATE,
+        H3_INDEX_RES8::VARCHAR AS H3_INDEX_RES8,
+        STORE_ID::VARCHAR AS STORE_ID,
+        STORE_BRAND::VARCHAR AS STORE_BRAND,
+        COMPETITOR_OR_SISTER_STORE_ID::VARCHAR AS COMPETITOR_OR_SISTER_STORE_ID,
+        PEER_BRAND::VARCHAR AS PEER_BRAND,
+        PEER_RELATIONSHIP::VARCHAR AS PEER_RELATIONSHIP,
+        COALESCE(FOCAL_ORDERS, 0)::FLOAT AS FOCAL_ORDERS,
+        COALESCE(PEER_ORDERS, 0)::FLOAT AS PEER_ORDERS,
+        COALESCE(FOCAL_REVENUE, 0)::FLOAT AS FOCAL_REVENUE,
+        COALESCE(PEER_REVENUE, 0)::FLOAT AS PEER_REVENUE,
+        COALESCE(TOTAL_CELL_ORDERS, 0)::FLOAT AS TOTAL_CELL_ORDERS,
+        COALESCE(TOTAL_CELL_REVENUE, 0)::FLOAT AS TOTAL_CELL_REVENUE,
+        COALESCE(PEER_REVENUE_SHARE, 0)::FLOAT AS PEER_REVENUE_SHARE,
+        COALESCE(CANNIBALIZATION_INTENSITY_INDEX, 0)::FLOAT AS CANNIBALIZATION_INTENSITY_INDEX,
+        PEER_RANK_IN_CELL::NUMBER AS PEER_RANK_IN_CELL
+    FROM SPATIAL_ANALYTICS.CORE.SPATIAL_CANNIBALIZATION_FACT
+
+    
+
+),
+
+enriched AS (
+
+    SELECT
+        EVENT_DATE,
+        H3_INDEX_RES8,
+        STORE_ID,
+        STORE_BRAND,
+        COMPETITOR_OR_SISTER_STORE_ID,
+        PEER_BRAND,
+        PEER_RELATIONSHIP,
+        FOCAL_ORDERS,
+        PEER_ORDERS,
+        FOCAL_REVENUE,
+        PEER_REVENUE,
+        TOTAL_CELL_ORDERS,
+        TOTAL_CELL_REVENUE,
+        PEER_REVENUE_SHARE,
+        CANNIBALIZATION_INTENSITY_INDEX,
+        PEER_RANK_IN_CELL,
+        CASE
+            WHEN PEER_RELATIONSHIP = 'SISTER_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.50 THEN 'HIGH_SISTER_CANNIBALIZATION'
+            WHEN PEER_RELATIONSHIP = 'SISTER_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.20 THEN 'MODERATE_SISTER_CANNIBALIZATION'
+            WHEN PEER_RELATIONSHIP = 'COMPETITOR_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.50 THEN 'HIGH_COMPETITOR_PRESSURE'
+            WHEN PEER_RELATIONSHIP = 'COMPETITOR_STORE' AND CANNIBALIZATION_INTENSITY_INDEX >= 0.20 THEN 'MODERATE_COMPETITOR_PRESSURE'
+            ELSE 'LOW_OVERLAP'
+        END AS CANNIBALIZATION_SEVERITY_TIER,
+        CURRENT_TIMESTAMP() AS DBT_UPDATED_AT
+    FROM source_pairs
+
+)
+
+SELECT *
+FROM enriched
+        )
+        order by (
+            EVENT_DATE, H3_INDEX_RES8
+        )
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:34:01.399876 [debug] [Thread-2 (]: SQL status: SUCCESS 230 in 1.405 seconds
+[0m19:34:01.400850 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:34:01.401947 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: alter table SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization cluster by (EVENT_DATE, H3_INDEX_RES8)
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */;
+[0m19:34:01.724337 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.322 seconds
+[0m19:34:01.733566 [debug] [Thread-2 (]: Applying DROP to: SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp
+[0m19:34:01.743528 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.fct_spatial_cannibalization"
+[0m19:34:01.744047 [debug] [Thread-2 (]: On model.spatial_cannibalization.fct_spatial_cannibalization: drop view if exists SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization__dbt_tmp cascade
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.fct_spatial_cannibalization"} */
+[0m19:34:01.900100 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.155 seconds
+[0m19:34:01.928624 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': '082218c1-d1a6-4fd1-aa6a-ca54630860c5', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab47bab350>]}
+[0m19:34:01.929919 [info ] [Thread-2 (]: 1 of 1 OK created sql incremental model CORE.fct_spatial_cannibalization ....... [[32mSUCCESS 1[0m in 2.05s]
+[0m19:34:01.931093 [debug] [Thread-2 (]: Finished running node model.spatial_cannibalization.fct_spatial_cannibalization
+[0m19:34:01.934211 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:34:01.934790 [debug] [MainThread]: Connection 'model.spatial_cannibalization.fct_spatial_cannibalization' was left open.
+[0m19:34:01.935274 [debug] [MainThread]: On model.spatial_cannibalization.fct_spatial_cannibalization: Close
+[0m19:34:02.226812 [info ] [MainThread]: 
+[0m19:34:02.227567 [info ] [MainThread]: Finished running 1 incremental model in 0 hours 0 minutes and 5.55 seconds (5.55s).
+[0m19:34:02.228856 [debug] [MainThread]: Command end result
+[0m19:34:02.278117 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:34:02.280498 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:34:02.282719 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:34:02.292477 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m19:34:02.293122 [info ] [MainThread]: 
+[0m19:34:02.293891 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:34:02.294705 [info ] [MainThread]: 
+[0m19:34:02.295531 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m19:34:02.297172 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 7.8749566, "process_in_blocks": "0", "process_kernel_time": 0.622137, "process_mem_max_rss": "277444", "process_out_blocks": "8336", "process_user_time": 5.064}
+[0m19:34:02.298489 [debug] [MainThread]: Command `dbt run` succeeded at 19:34:02.298325 after 7.88 seconds
+[0m19:34:02.299302 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab4486e150>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab47a3ec10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x76ab4c15d630>]}
+[0m19:34:02.300073 [debug] [MainThread]: Flushing usage events
+[0m19:34:03.131169 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m19:34:07.258295 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b0930f9e80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b095107890>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b091997ed0>]}
+
+
+============================== 19:34:07.261753 | b7bf01d2-021c-4965-9d3f-27b9f83f54a6 ==============================
+[0m19:34:07.261753 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m19:34:07.262570 [debug] [MainThread]: running dbt with arguments {'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'partial_parse': 'True', 'version_check': 'True', 'write_json': 'True', 'hints_enabled': 'True', 'cache_selected_only': 'False', 'printer_width': '80', 'use_colors': 'True', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs', 'indirect_selection': 'eager', 'empty': 'None', 'warn_error': 'None', 'no_print': 'None', 'log_format': 'default', 'static_parser': 'True', 'introspect': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': '/home/codespace/.dbt', 'use_experimental_parser': 'False', 'invocation_command': 'dbt test --select fct_spatial_cannibalization', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'maximum_seed_size_mib': '1', 'quiet': 'False'}
+[0m19:34:07.263070 [debug] [MainThread]: Tracking: tracking
+[0m19:34:07.947907 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m19:34:07.948604 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m19:34:07.949139 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m19:34:08.251123 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b7bf01d2-021c-4965-9d3f-27b9f83f54a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b07cdeb490>]}
+[0m19:34:08.365042 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b7bf01d2-021c-4965-9d3f-27b9f83f54a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b0926da470>]}
+[0m19:34:08.366213 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m19:34:08.555016 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m19:34:08.721669 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m19:34:08.722221 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m19:34:08.722668 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m19:34:08.733160 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b7bf01d2-021c-4965-9d3f-27b9f83f54a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b07782f950>]}
+[0m19:34:08.932724 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:34:08.935095 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:34:08.948939 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:34:08.966703 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b7bf01d2-021c-4965-9d3f-27b9f83f54a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b077772a80>]}
+[0m19:34:08.967321 [info ] [MainThread]: Found 1 model, 10 data tests, 1 source, 568 macros
+[0m19:34:08.967866 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b7bf01d2-021c-4965-9d3f-27b9f83f54a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b077661390>]}
+[0m19:34:08.970153 [info ] [MainThread]: 
+[0m19:34:08.970757 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m19:34:08.971232 [info ] [MainThread]: 
+[0m19:34:08.971987 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m19:34:08.973300 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS_CORE'
+[0m19:34:08.999122 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:34:08.999690 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m19:34:09.000153 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m19:34:11.046741 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 2.047 seconds
+[0m19:34:11.053674 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m19:34:11.054183 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m19:34:11.231343 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.177 seconds
+[0m19:34:11.234170 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b7bf01d2-021c-4965-9d3f-27b9f83f54a6', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b0776125b0>]}
+[0m19:34:11.237741 [debug] [Thread-5 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:34:11.238414 [debug] [Thread-4 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:34:11.238906 [debug] [Thread-3 (]: Began running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:34:11.239436 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:34:11.239936 [info ] [Thread-5 (]: 4 of 6 START test not_null_fct_spatial_cannibalization_EVENT_DATE .............. [RUN]
+[0m19:34:11.240638 [info ] [Thread-4 (]: 3 of 6 START test not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID  [RUN]
+[0m19:34:11.241265 [info ] [Thread-3 (]: 2 of 6 START test accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE  [RUN]
+[0m19:34:11.241900 [info ] [Thread-2 (]: 1 of 6 START test accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP  [RUN]
+[0m19:34:11.242688 [debug] [Thread-5 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9'
+[0m19:34:11.243391 [debug] [Thread-4 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0'
+[0m19:34:11.244126 [debug] [Thread-3 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7'
+[0m19:34:11.245087 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb)
+[0m19:34:11.245931 [debug] [Thread-5 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:34:11.246575 [debug] [Thread-4 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:34:11.247510 [debug] [Thread-3 (]: Began compiling node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:34:11.248407 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:34:11.295924 [debug] [Thread-5 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:34:11.304361 [debug] [Thread-4 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:34:11.327137 [debug] [Thread-4 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:34:11.338259 [debug] [Thread-5 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:34:11.332411 [debug] [Thread-3 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:34:11.375422 [debug] [Thread-3 (]: Began executing node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:34:11.384691 [debug] [Thread-3 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:34:11.403417 [debug] [Thread-4 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:34:11.405264 [debug] [Thread-5 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:34:11.409184 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:34:11.410649 [debug] [Thread-4 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"
+[0m19:34:11.411554 [debug] [Thread-4 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select COMPETITOR_OR_SISTER_STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where COMPETITOR_OR_SISTER_STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0"} */
+[0m19:34:11.412090 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m19:34:11.414468 [debug] [Thread-3 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"
+[0m19:34:11.413442 [debug] [Thread-5 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"
+[0m19:34:11.415765 [debug] [Thread-5 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select EVENT_DATE
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where EVENT_DATE is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9"} */
+[0m19:34:11.412676 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:34:11.418720 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:34:11.415037 [debug] [Thread-3 (]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        PEER_RELATIONSHIP as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    group by PEER_RELATIONSHIP
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'SISTER_STORE','COMPETITOR_STORE'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7"} */
+[0m19:34:11.416338 [debug] [Thread-5 (]: Opening a new connection, currently in state init
+[0m19:34:11.424929 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"
+[0m19:34:11.421942 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m19:34:11.425569 [debug] [Thread-2 (]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        CANNIBALIZATION_SEVERITY_TIER as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+    group by CANNIBALIZATION_SEVERITY_TIER
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'HIGH_SISTER_CANNIBALIZATION','MODERATE_SISTER_CANNIBALIZATION','HIGH_COMPETITOR_PRESSURE','MODERATE_COMPETITOR_PRESSURE','LOW_OVERLAP'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb"} */
+[0m19:34:11.638099 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.208 seconds
+[0m19:34:11.648731 [info ] [Thread-2 (]: 1 of 6 PASS accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP  [[32mPASS[0m in 0.40s]
+[0m19:34:11.649654 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb
+[0m19:34:11.650206 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:34:11.650839 [info ] [Thread-2 (]: 5 of 6 START test not_null_fct_spatial_cannibalization_H3_INDEX_RES8 ........... [RUN]
+[0m19:34:11.651529 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_CANNIBALIZATION_SEVERITY_TIER__HIGH_SISTER_CANNIBALIZATION__MODERATE_SISTER_CANNIBALIZATION__HIGH_COMPETITOR_PRESSURE__MODERATE_COMPETITOR_PRESSURE__LOW_OVERLAP.518b17c6fb, now test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee)
+[0m19:34:11.652066 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:34:11.660511 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:34:11.661300 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:34:11.663440 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:34:11.664480 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"
+[0m19:34:11.665032 [debug] [Thread-2 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select H3_INDEX_RES8
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where H3_INDEX_RES8 is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee"} */
+[0m19:34:11.844121 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.178 seconds
+[0m19:34:11.846669 [info ] [Thread-2 (]: 5 of 6 PASS not_null_fct_spatial_cannibalization_H3_INDEX_RES8 ................. [[32mPASS[0m in 0.20s]
+[0m19:34:11.847614 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee
+[0m19:34:11.848176 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:34:11.848818 [info ] [Thread-2 (]: 6 of 6 START test not_null_fct_spatial_cannibalization_STORE_ID ................ [RUN]
+[0m19:34:11.849516 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly test.spatial_cannibalization.not_null_fct_spatial_cannibalization_H3_INDEX_RES8.a0925ba9ee, now test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442)
+[0m19:34:11.850006 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:34:11.858150 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:34:11.858959 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:34:11.861304 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:34:11.862568 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"
+[0m19:34:11.863331 [debug] [Thread-2 (]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442"} */
+[0m19:34:12.199714 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 0.788 seconds
+[0m19:34:12.202302 [info ] [Thread-4 (]: 3 of 6 PASS not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID . [[32mPASS[0m in 0.96s]
+[0m19:34:12.203182 [debug] [Thread-4 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0
+[0m19:34:12.409352 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.545 seconds
+[0m19:34:12.411975 [info ] [Thread-2 (]: 6 of 6 PASS not_null_fct_spatial_cannibalization_STORE_ID ...................... [[32mPASS[0m in 0.56s]
+[0m19:34:12.412911 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442
+[0m19:34:12.423375 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 1.001 seconds
+[0m19:34:12.425784 [info ] [Thread-3 (]: 2 of 6 PASS accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE  [[32mPASS[0m in 1.18s]
+[0m19:34:12.426683 [debug] [Thread-3 (]: Finished running node test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7
+[0m19:34:13.594714 [debug] [Thread-5 (]: SQL status: SUCCESS 1 in 2.178 seconds
+[0m19:34:13.597539 [info ] [Thread-5 (]: 4 of 6 PASS not_null_fct_spatial_cannibalization_EVENT_DATE .................... [[32mPASS[0m in 2.35s]
+[0m19:34:13.598864 [debug] [Thread-5 (]: Finished running node test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9
+[0m19:34:13.601654 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m19:34:13.602561 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442' was left open.
+[0m19:34:13.603334 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_STORE_ID.8644b74442: Close
+[0m19:34:13.894650 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9' was left open.
+[0m19:34:13.895395 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_EVENT_DATE.b9b99135e9: Close
+[0m19:34:14.198689 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0' was left open.
+[0m19:34:14.199284 [debug] [MainThread]: On test.spatial_cannibalization.not_null_fct_spatial_cannibalization_COMPETITOR_OR_SISTER_STORE_ID.eae92b71f0: Close
+[0m19:34:14.496195 [debug] [MainThread]: Connection 'test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7' was left open.
+[0m19:34:14.496802 [debug] [MainThread]: On test.spatial_cannibalization.accepted_values_fct_spatial_cannibalization_PEER_RELATIONSHIP__SISTER_STORE__COMPETITOR_STORE.9071949da7: Close
+[0m19:34:14.787592 [info ] [MainThread]: 
+[0m19:34:14.788341 [info ] [MainThread]: Finished running 6 data tests in 0 hours 0 minutes and 5.82 seconds (5.82s).
+[0m19:34:14.790093 [debug] [MainThread]: Command end result
+[0m19:34:14.835519 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m19:34:14.837938 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m19:34:14.840217 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m19:34:14.850668 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m19:34:14.851137 [info ] [MainThread]: 
+[0m19:34:14.851828 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m19:34:14.852564 [info ] [MainThread]: 
+[0m19:34:14.853387 [info ] [MainThread]: Done. PASS=6 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=6
+[0m19:34:14.854860 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 7.733738, "process_in_blocks": "0", "process_kernel_time": 0.680709, "process_mem_max_rss": "284440", "process_out_blocks": "8448", "process_user_time": 5.01664}
+[0m19:34:14.855712 [debug] [MainThread]: Command `dbt test` succeeded at 19:34:14.855596 after 7.73 seconds
+[0m19:34:14.856204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b07741ebd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b074391ff0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b074391c80>]}
+[0m19:34:14.856740 [debug] [MainThread]: Flushing usage events
+[0m19:34:15.651694 [debug] [MainThread]: An error was encountered while trying to flush usage events
