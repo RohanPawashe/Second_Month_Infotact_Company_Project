@@ -1,5 +1,6 @@
 import Controlpanel from './Controlpanel'
 import GeopulseCards from './GeopulseCards'
+import VisitorBarChart from './charts/VisitorBarChart'
 function Dashboard() {
   return (
     <main className="flex-1 bg-gray-100 p-6">
@@ -8,6 +9,8 @@ function Dashboard() {
       </h2>
 
       <GeopulseCards />
+
+      <VisitorBarChart/>
       
       <Controlpanel/>
 
