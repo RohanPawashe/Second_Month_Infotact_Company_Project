@@ -24,6 +24,14 @@ Week 2 was Sedona:
   what Snowflake gave me in Week 1
 - saved the matched pings as parquet and loaded them into STAGING.STORE_PINGS
 
+
+Week 3 was a spatial audit and memory check:
+- ran the same ST_Contains join on 1M, 2M and 5M random pings spread over the
+  same Pune area, with the driver limited to 2 GB of memory
+- checked every match a second way, using the real distance to the store
+  (ST_DistanceSpheroid), so I'm not just trusting the polygon
+- recorded time, peak heap memory and disk spill for each run
+
 ## How to run it
 
 Snowflake files (I ran these in Snowsight, in this order):
@@ -33,6 +41,8 @@ Snowflake files (I ran these in Snowsight, in this order):
 4. load_pings.sql - upload the pings parquet to the stage first
 5. load_stores.sql - upload stores.csv to the stage first
 6. validation_queries.sql
+
+python spatial\spatial_audit.py
 
 Sedona scripts, run from the repo root:
 ```
@@ -83,6 +93,40 @@ why. ST_Buffer gives a polygon with lots of small straight edges, not a perfect
 circle, so it sits very slightly inside the real 500m. The missing pings are
 right at the edge (around 499m away). Snowflake's ST_DWITHIN uses the exact
 distance, so it catches them. It's not a bug.
+
+
+## Spatial audit (Week 3)
+
+spatial/spatial_audit.py checks that the join is correct and that it doesn't
+run out of memory with millions of points. It does three things:
+1. Checks the 8 catchments are valid polygons and that each one contains its
+   own store.
+2. Prints the join plan. It shows BroadcastIndexJoin, so Sedona puts the
+   catchments in an R-tree index and doesn't compare every ping with every
+   store one by one.
+3. Runs the join on the real 20k pings and then on 1M, 2M and 5M random pings.
+   For every ping it also works out the real distance to each store and
+   compares the two answers.
+
+Driver memory was set to 2 GB (2048 MB heap). My results:
+
+| Run | Pings | Polygon hits | Within 500m | Wrong pairs | Seconds | Peak heap (MB) | Spill (MB) |
+|-----|-------|--------------|-------------|-------------|---------|----------------|------------|
+| real_20k | 20,000 | 1,076 | 1,082 | 0 | 4.3 | 271 | 0 |
+| synthetic_1M | 1,000,000 | 38,420 | 38,656 | 0 | 12.7 | 976 | 0 |
+| synthetic_2M | 2,000,000 | 76,931 | 77,385 | 0 | 15.8 | 798 | 0 |
+| synthetic_5M | 5,000,000 | 191,948 | 193,048 | 0 | 36.8 | 1,251 | 0 |
+
+- The real data still gives 1076, same as Week 2.
+- 5M pings ran in under 40 seconds. Peak heap was about 1.25 GB of the 2 GB,
+  nothing spilled to disk and there was no out of memory error.
+- "Within 500m" is a bit higher than "Polygon hits" for the same reason as in
+  Week 2: the buffer is a polygon with straight edges, not a perfect circle.
+  All of those differences are within 3m of the edge (the closest missed ping
+  was 497.7m away), so I count anything more than 3m off as a wrong pair.
+  There were none.
+- Seconds and peak heap change a little on every run. The counts stay the same
+  because the random pings use a fixed seed.
 
 ## For the dbt side
 
