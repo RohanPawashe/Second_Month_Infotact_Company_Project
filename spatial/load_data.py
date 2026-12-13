@@ -9,8 +9,8 @@ PINGS_PATH = str(PROJECT_ROOT / "data" / "raw_pings.parquet")
 STORES_PATH = str(PROJECT_ROOT / "data" / "stores.csv")
 
 
-def load_pings(sedona):
-    pings = sedona.read.parquet(PINGS_PATH)
+def load_pings(sedona, path=PINGS_PATH):
+    pings = sedona.read.parquet(path)
     return (
         pings
         .withColumn("ping_ts", F.to_timestamp("Timestamp"))
