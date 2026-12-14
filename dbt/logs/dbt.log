@@ -2090,3 +2090,347 @@ where STORE_ID is null
 [0m19:34:14.856204 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b07741ebd0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b074391ff0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x75b074391c80>]}
 [0m19:34:14.856740 [debug] [MainThread]: Flushing usage events
 [0m19:34:15.651694 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m16:59:36.215939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755e04374c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755e061d56d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755e02bbbc50>]}
+
+
+============================== 16:59:36.255910 | db8865c9-e371-4938-9a99-283fef74569f ==============================
+[0m16:59:36.255910 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m16:59:36.256631 [debug] [MainThread]: running dbt with arguments {'log_cache_events': 'False', 'partial_parse': 'True', 'static_parser': 'True', 'printer_width': '80', 'invocation_command': 'dbt run --select mart_store_cannibalization_summary', 'log_format': 'default', 'maximum_seed_size_mib': '1', 'introspect': 'True', 'fail_fast': 'False', 'quiet': 'False', 'hints_enabled': 'True', 'send_anonymous_usage_stats': 'True', 'cache_selected_only': 'False', 'empty': 'False', 'warn_error': 'None', 'version_check': 'True', 'write_json': 'True', 'use_experimental_parser': 'False', 'profiles_dir': '/home/codespace/.dbt', 'debug': 'False', 'use_colors': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'indirect_selection': 'eager', 'no_print': 'None', 'target_path': 'None', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs'}
+[0m16:59:36.257146 [debug] [MainThread]: Tracking: tracking
+[0m16:59:48.207098 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m16:59:48.207885 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m16:59:48.208435 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m16:59:48.766128 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755ded2ece90>]}
+[0m16:59:48.850265 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755ded0b7240>]}
+[0m16:59:48.851695 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m16:59:49.209332 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m16:59:49.678977 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 1 files added, 1 files changed.
+[0m16:59:49.681100 [debug] [MainThread]: Partial parsing: added file: spatial_cannibalization://models/marts/mart_store_cannibalization_summary.sql
+[0m16:59:49.681933 [debug] [MainThread]: Partial parsing: updated file: spatial_cannibalization://models/marts/schema.yml
+[0m16:59:50.536370 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755deca6f750>]}
+[0m16:59:50.663721 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m16:59:50.667143 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m16:59:50.694341 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m16:59:50.712433 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755dec29a4e0>]}
+[0m16:59:50.713288 [info ] [MainThread]: Found 13 data tests, 2 models, 1 source, 568 macros
+[0m16:59:50.713939 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755dec2875b0>]}
+[0m16:59:50.717026 [info ] [MainThread]: 
+[0m16:59:50.717821 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m16:59:50.718561 [info ] [MainThread]: 
+[0m16:59:50.719595 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m16:59:50.721873 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS'
+[0m16:59:50.744281 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS"
+[0m16:59:50.744812 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS: show terse schemas in database SPATIAL_ANALYTICS
+    limit 10000
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS"} */
+[0m16:59:50.745261 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m16:59:55.533597 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 4.788 seconds
+[0m16:59:55.541601 [debug] [ThreadPool]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS, now list_SPATIAL_ANALYTICS_CORE)
+[0m16:59:55.561094 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m16:59:55.561607 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m16:59:55.776432 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 0.214 seconds
+[0m16:59:55.791051 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m16:59:55.791582 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m16:59:55.968583 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.177 seconds
+[0m16:59:55.971188 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755dec1928f0>]}
+[0m16:59:55.975006 [debug] [Thread-2 (]: Began running node model.spatial_cannibalization.mart_store_cannibalization_summary
+[0m16:59:55.975729 [info ] [Thread-2 (]: 1 of 1 START sql table model CORE.mart_store_cannibalization_summary ........... [RUN]
+[0m16:59:55.976402 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now model.spatial_cannibalization.mart_store_cannibalization_summary)
+[0m16:59:55.976938 [debug] [Thread-2 (]: Began compiling node model.spatial_cannibalization.mart_store_cannibalization_summary
+[0m16:59:55.984904 [debug] [Thread-2 (]: Writing injected SQL for node "model.spatial_cannibalization.mart_store_cannibalization_summary"
+[0m16:59:55.985814 [debug] [Thread-2 (]: Began executing node model.spatial_cannibalization.mart_store_cannibalization_summary
+[0m16:59:56.058635 [debug] [Thread-2 (]: Writing runtime sql for node "model.spatial_cannibalization.mart_store_cannibalization_summary"
+[0m16:59:56.061303 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.mart_store_cannibalization_summary"
+[0m16:59:56.061961 [debug] [Thread-2 (]: On model.spatial_cannibalization.mart_store_cannibalization_summary: create or replace transient table SPATIAL_ANALYTICS.CORE.mart_store_cannibalization_summary
+    
+
+    
+    
+    
+    
+    as (select * from (
+            
+
+WITH base_pairs AS (
+
+    SELECT
+        EVENT_DATE,
+        STORE_ID,
+        STORE_BRAND,
+        PEER_RELATIONSHIP,
+        CANNIBALIZATION_SEVERITY_TIER,
+        COMPETITOR_OR_SISTER_STORE_ID,
+        FOCAL_ORDERS,
+        PEER_ORDERS,
+        FOCAL_REVENUE,
+        PEER_REVENUE,
+        PEER_REVENUE_SHARE,
+        CANNIBALIZATION_INTENSITY_INDEX
+    FROM SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+
+),
+
+store_daily AS (
+
+    SELECT
+        EVENT_DATE,
+        STORE_ID,
+        ANY_VALUE(STORE_BRAND) AS STORE_BRAND,
+        COUNT(DISTINCT COMPETITOR_OR_SISTER_STORE_ID) AS TOTAL_PEER_STORES,
+        COUNT_IF(PEER_RELATIONSHIP = 'SISTER_STORE') AS SISTER_STORE_PAIRS,
+        COUNT_IF(PEER_RELATIONSHIP = 'COMPETITOR_STORE') AS COMPETITOR_STORE_PAIRS,
+        MAX(FOCAL_ORDERS) AS FOCAL_ORDERS,
+        COALESCE(SUM(PEER_ORDERS), 0)::FLOAT AS TOTAL_PEER_ORDERS,
+        MAX(FOCAL_REVENUE) AS FOCAL_REVENUE,
+        COALESCE(SUM(PEER_REVENUE), 0)::FLOAT AS TOTAL_PEER_REVENUE,
+        COALESCE(AVG(PEER_REVENUE_SHARE), 0)::FLOAT AS AVG_PEER_REVENUE_SHARE,
+        COALESCE(MAX(CANNIBALIZATION_INTENSITY_INDEX), 0)::FLOAT AS MAX_CANNIBALIZATION_INTENSITY,
+        COALESCE(AVG(CANNIBALIZATION_INTENSITY_INDEX), 0)::FLOAT AS AVG_CANNIBALIZATION_INTENSITY
+    FROM base_pairs
+    GROUP BY EVENT_DATE, STORE_ID
+
+)
+
+SELECT
+    EVENT_DATE,
+    STORE_ID,
+    STORE_BRAND,
+    TOTAL_PEER_STORES,
+    SISTER_STORE_PAIRS,
+    COMPETITOR_STORE_PAIRS,
+    FOCAL_ORDERS,
+    TOTAL_PEER_ORDERS,
+    FOCAL_REVENUE,
+    TOTAL_PEER_REVENUE,
+    ROUND(AVG_PEER_REVENUE_SHARE, 4) AS AVG_PEER_REVENUE_SHARE,
+    ROUND(MAX_CANNIBALIZATION_INTENSITY, 4) AS MAX_CANNIBALIZATION_INTENSITY,
+    ROUND(AVG_CANNIBALIZATION_INTENSITY, 4) AS AVG_CANNIBALIZATION_INTENSITY,
+    CASE
+        WHEN MAX_CANNIBALIZATION_INTENSITY >= 0.50 THEN 'CRITICAL_EXPOSURE'
+        WHEN MAX_CANNIBALIZATION_INTENSITY >= 0.20 THEN 'ELEVATED_EXPOSURE'
+        ELSE 'NORMAL_EXPOSURE'
+    END AS STORE_EXPOSURE_STATUS,
+    CURRENT_TIMESTAMP() AS DBT_UPDATED_AT
+FROM store_daily
+        )
+        order by (
+            EVENT_DATE, STORE_ID
+        )
+    )
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.mart_store_cannibalization_summary"} */;
+[0m16:59:58.518972 [debug] [Thread-2 (]: SQL status: SUCCESS 200 in 2.456 seconds
+[0m16:59:58.519675 [debug] [Thread-2 (]: Using snowflake connection "model.spatial_cannibalization.mart_store_cannibalization_summary"
+[0m16:59:58.520216 [debug] [Thread-2 (]: On model.spatial_cannibalization.mart_store_cannibalization_summary: alter table SPATIAL_ANALYTICS.CORE.mart_store_cannibalization_summary cluster by (EVENT_DATE, STORE_ID)
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "model.spatial_cannibalization.mart_store_cannibalization_summary"} */;
+[0m16:59:58.878148 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 0.357 seconds
+[0m16:59:58.905053 [debug] [Thread-2 (]: Sending event: {'category': 'dbt', 'action': 'run_model', 'label': 'db8865c9-e371-4938-9a99-283fef74569f', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755dec1ca5d0>]}
+[0m16:59:58.905890 [info ] [Thread-2 (]: 1 of 1 OK created sql table model CORE.mart_store_cannibalization_summary ...... [[32mSUCCESS 1[0m in 2.93s]
+[0m16:59:58.906751 [debug] [Thread-2 (]: Finished running node model.spatial_cannibalization.mart_store_cannibalization_summary
+[0m16:59:58.908670 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m16:59:58.909082 [debug] [MainThread]: Connection 'model.spatial_cannibalization.mart_store_cannibalization_summary' was left open.
+[0m16:59:58.909539 [debug] [MainThread]: On model.spatial_cannibalization.mart_store_cannibalization_summary: Close
+[0m16:59:59.209545 [info ] [MainThread]: 
+[0m16:59:59.210224 [info ] [MainThread]: Finished running 1 table model in 0 hours 0 minutes and 8.49 seconds (8.49s).
+[0m16:59:59.211232 [debug] [MainThread]: Command end result
+[0m16:59:59.310958 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m16:59:59.313371 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m16:59:59.315512 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m16:59:59.323344 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m16:59:59.323810 [info ] [MainThread]: 
+[0m16:59:59.324421 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m16:59:59.324963 [info ] [MainThread]: 
+[0m16:59:59.325530 [info ] [MainThread]: Done. PASS=1 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=1
+[0m16:59:59.328128 [debug] [MainThread]: Resource report: {"command_name": "run", "command_success": true, "command_wall_clock_time": 23.214844, "process_in_blocks": "261736", "process_kernel_time": 0.836845, "process_mem_max_rss": "289740", "process_out_blocks": "9808", "process_user_time": 6.203438}
+[0m16:59:59.329160 [debug] [MainThread]: Command `dbt run` succeeded at 16:59:59.329004 after 23.22 seconds
+[0m16:59:59.329842 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755de7501230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755de7521270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x755de7521130>]}
+[0m16:59:59.330328 [debug] [MainThread]: Flushing usage events
+[0m17:00:00.166371 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m17:00:04.217251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66fee34c20>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a6700c916d0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66fd47bc50>]}
+
+
+============================== 17:00:04.220568 | 9dcfdeb3-c638-439a-8a09-b6021575940d ==============================
+[0m17:00:04.220568 [info ] [MainThread]: Running with dbt=1.13.0-b1
+[0m17:00:04.221359 [debug] [MainThread]: running dbt with arguments {'printer_width': '80', 'log_path': '/workspaces/Second_Month_Infotact_Company_Project/dbt/logs', 'no_print': 'None', 'warn_error': 'None', 'invocation_command': 'dbt test --select mart_store_cannibalization_summary', 'target_path': 'None', 'send_anonymous_usage_stats': 'True', 'partial_parse': 'True', 'indirect_selection': 'eager', 'empty': 'None', 'write_json': 'True', 'quiet': 'False', 'use_colors': 'True', 'version_check': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'log_cache_events': 'False', 'hints_enabled': 'True', 'static_parser': 'True', 'maximum_seed_size_mib': '1', 'profiles_dir': '/home/codespace/.dbt', 'fail_fast': 'False', 'use_experimental_parser': 'False', 'log_format': 'default', 'debug': 'False', 'cache_selected_only': 'False', 'introspect': 'True'}
+[0m17:00:04.221915 [debug] [MainThread]: Tracking: tracking
+[0m17:00:04.856885 [debug] [MainThread]: Snowflake adapter: Setting snowflake.connector to ERROR (file logging only)
+[0m17:00:04.857506 [debug] [MainThread]: Snowflake adapter: Setting botocore to ERROR (file logging only)
+[0m17:00:04.858052 [debug] [MainThread]: Snowflake adapter: Setting boto3 to ERROR (file logging only)
+[0m17:00:05.127004 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '9dcfdeb3-c638-439a-8a09-b6021575940d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e7c18e90>]}
+[0m17:00:05.210043 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '9dcfdeb3-c638-439a-8a09-b6021575940d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e7be3240>]}
+[0m17:00:05.211014 [info ] [MainThread]: Registered adapter: snowflake=1.12.6
+[0m17:00:05.399793 [debug] [MainThread]: checksum: eff96f33a14b9559d6ea25fbb19039423355fdcdd9a6a5eb33bd211be55beade, vars: {}, profile: spatial_cannibalization_sf, target: dev, version: 1.13.0b1
+[0m17:00:05.564751 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m17:00:05.565223 [debug] [MainThread]: Nothing changed, skipping partial parsing.
+[0m17:00:05.565683 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m17:00:05.576010 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '9dcfdeb3-c638-439a-8a09-b6021575940d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e754e550>]}
+[0m17:00:05.752884 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m17:00:05.755411 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m17:00:05.769157 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m17:00:05.829721 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '9dcfdeb3-c638-439a-8a09-b6021575940d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e74c4b90>]}
+[0m17:00:05.830303 [info ] [MainThread]: Found 13 data tests, 2 models, 1 source, 568 macros
+[0m17:00:05.830919 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9dcfdeb3-c638-439a-8a09-b6021575940d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e730baf0>]}
+[0m17:00:05.833072 [info ] [MainThread]: 
+[0m17:00:05.833638 [info ] [MainThread]: Concurrency: 4 threads (target='dev')
+[0m17:00:05.834114 [info ] [MainThread]: 
+[0m17:00:05.834859 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m17:00:05.841069 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_SPATIAL_ANALYTICS_CORE'
+[0m17:00:05.864895 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m17:00:05.865338 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show objects in SPATIAL_ANALYTICS.CORE
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */;
+[0m17:00:05.865837 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m17:00:08.465766 [debug] [ThreadPool]: SQL status: SUCCESS 3 in 2.600 seconds
+[0m17:00:08.472312 [debug] [ThreadPool]: Using snowflake connection "list_SPATIAL_ANALYTICS_CORE"
+[0m17:00:08.472795 [debug] [ThreadPool]: On list_SPATIAL_ANALYTICS_CORE: show user functions in SPATIAL_ANALYTICS.CORE
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "connection_name": "list_SPATIAL_ANALYTICS_CORE"} */
+[0m17:00:08.641300 [debug] [ThreadPool]: SQL status: SUCCESS 0 in 0.168 seconds
+[0m17:00:08.643976 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '9dcfdeb3-c638-439a-8a09-b6021575940d', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e7279570>]}
+[0m17:00:08.647171 [debug] [Thread-3 (]: Began running node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed
+[0m17:00:08.647771 [debug] [Thread-4 (]: Began running node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717
+[0m17:00:08.649414 [info ] [Thread-4 (]: 3 of 3 START test not_null_mart_store_cannibalization_summary_STORE_ID ......... [RUN]
+[0m17:00:08.650215 [debug] [Thread-4 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717'
+[0m17:00:08.648246 [debug] [Thread-2 (]: Began running node test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273
+[0m17:00:08.648768 [info ] [Thread-3 (]: 2 of 3 START test not_null_mart_store_cannibalization_summary_EVENT_DATE ....... [RUN]
+[0m17:00:08.651937 [debug] [Thread-3 (]: Acquiring new snowflake connection 'test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed'
+[0m17:00:08.652612 [debug] [Thread-3 (]: Began compiling node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed
+[0m17:00:08.650833 [debug] [Thread-4 (]: Began compiling node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717
+[0m17:00:08.651361 [info ] [Thread-2 (]: 1 of 3 START test accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE  [RUN]
+[0m17:00:08.679175 [debug] [Thread-2 (]: Re-using an available connection from the pool (formerly list_SPATIAL_ANALYTICS_CORE, now test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273)
+[0m17:00:08.679875 [debug] [Thread-3 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed"
+[0m17:00:08.682591 [debug] [Thread-4 (]: Writing injected SQL for node "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717"
+[0m17:00:08.683926 [debug] [Thread-3 (]: Began executing node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed
+[0m17:00:08.683082 [debug] [Thread-2 (]: Began compiling node test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273
+[0m17:00:08.731540 [debug] [Thread-3 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed"
+[0m17:00:08.739902 [debug] [Thread-2 (]: Writing injected SQL for node "test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273"
+[0m17:00:08.737195 [debug] [Thread-4 (]: Began executing node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717
+[0m17:00:08.744860 [debug] [Thread-4 (]: Writing runtime sql for node "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717"
+[0m17:00:08.741011 [debug] [Thread-3 (]: Using snowflake connection "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed"
+[0m17:00:08.746807 [debug] [Thread-3 (]: On test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select EVENT_DATE
+from SPATIAL_ANALYTICS.CORE.mart_store_cannibalization_summary
+where EVENT_DATE is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed"} */
+[0m17:00:08.745789 [debug] [Thread-2 (]: Began executing node test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273
+[0m17:00:08.750223 [debug] [Thread-2 (]: Writing runtime sql for node "test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273"
+[0m17:00:08.748152 [debug] [Thread-3 (]: Opening a new connection, currently in state init
+[0m17:00:08.747687 [debug] [Thread-4 (]: Using snowflake connection "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717"
+[0m17:00:08.752201 [debug] [Thread-4 (]: On test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+
+
+select STORE_ID
+from SPATIAL_ANALYTICS.CORE.mart_store_cannibalization_summary
+where STORE_ID is null
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717"} */
+[0m17:00:08.752769 [debug] [Thread-4 (]: Opening a new connection, currently in state init
+[0m17:00:08.751601 [debug] [Thread-2 (]: Using snowflake connection "test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273"
+[0m17:00:08.753762 [debug] [Thread-2 (]: On test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273: select
+      count(*) as failures,
+      count(*) != 0 as should_warn,
+      count(*) != 0 as should_error
+    from (
+      
+    
+  
+    
+    
+
+with all_values as (
+
+    select
+        STORE_EXPOSURE_STATUS as value_field,
+        count(*) as n_records
+
+    from SPATIAL_ANALYTICS.CORE.mart_store_cannibalization_summary
+    group by STORE_EXPOSURE_STATUS
+
+)
+
+select *
+from all_values
+where value_field not in (
+    'CRITICAL_EXPOSURE','ELEVATED_EXPOSURE','NORMAL_EXPOSURE'
+)
+
+
+
+  
+  
+      
+    ) dbt_internal_test
+/* {"app": "dbt", "dbt_version": "1.13.0b1", "profile_name": "spatial_cannibalization_sf", "target_name": "dev", "node_id": "test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273"} */
+[0m17:00:09.902928 [debug] [Thread-2 (]: SQL status: SUCCESS 1 in 1.145 seconds
+[0m17:00:09.921527 [info ] [Thread-2 (]: 1 of 3 PASS accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE  [[32mPASS[0m in 1.24s]
+[0m17:00:09.922891 [debug] [Thread-2 (]: Finished running node test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273
+[0m17:00:10.063618 [debug] [Thread-4 (]: SQL status: SUCCESS 1 in 1.311 seconds
+[0m17:00:10.065929 [info ] [Thread-4 (]: 3 of 3 PASS not_null_mart_store_cannibalization_summary_STORE_ID ............... [[32mPASS[0m in 1.42s]
+[0m17:00:10.066795 [debug] [Thread-4 (]: Finished running node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717
+[0m17:00:11.067137 [debug] [Thread-3 (]: SQL status: SUCCESS 1 in 2.319 seconds
+[0m17:00:11.069574 [info ] [Thread-3 (]: 2 of 3 PASS not_null_mart_store_cannibalization_summary_EVENT_DATE ............. [[32mPASS[0m in 2.42s]
+[0m17:00:11.070397 [debug] [Thread-3 (]: Finished running node test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed
+[0m17:00:11.072385 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m17:00:11.072864 [debug] [MainThread]: Connection 'test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273' was left open.
+[0m17:00:11.073298 [debug] [MainThread]: On test.spatial_cannibalization.accepted_values_mart_store_cannibalization_summary_STORE_EXPOSURE_STATUS__CRITICAL_EXPOSURE__ELEVATED_EXPOSURE__NORMAL_EXPOSURE.152145b273: Close
+[0m17:00:11.362147 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717' was left open.
+[0m17:00:11.362766 [debug] [MainThread]: On test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_STORE_ID.cfd5759717: Close
+[0m17:00:11.698911 [debug] [MainThread]: Connection 'test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed' was left open.
+[0m17:00:11.699379 [debug] [MainThread]: On test.spatial_cannibalization.not_null_mart_store_cannibalization_summary_EVENT_DATE.6bd8a4b8ed: Close
+[0m17:00:12.001093 [info ] [MainThread]: 
+[0m17:00:12.001767 [info ] [MainThread]: Finished running 3 data tests in 0 hours 0 minutes and 6.17 seconds (6.17s).
+[0m17:00:12.003007 [debug] [MainThread]: Command end result
+[0m17:00:12.045049 [debug] [MainThread]: Wrote artifact WritableManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/manifest.json
+[0m17:00:12.047193 [debug] [MainThread]: Wrote artifact SemanticManifest to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/semantic_manifest.json
+[0m17:00:12.049333 [debug] [MainThread]: Wrote artifact OsiDocument to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/osi_document.json
+[0m17:00:12.058220 [debug] [MainThread]: Wrote artifact RunExecutionResult to /workspaces/Second_Month_Infotact_Company_Project/dbt/target/run_results.json
+[0m17:00:12.058690 [info ] [MainThread]: 
+[0m17:00:12.059252 [info ] [MainThread]: [32mCompleted successfully[0m
+[0m17:00:12.059791 [info ] [MainThread]: 
+[0m17:00:12.060328 [info ] [MainThread]: Done. PASS=3 WARN=0 ERROR=0 SKIP=0 NO-OP=0 REUSED=0 TOTAL=3
+[0m17:00:12.061544 [debug] [MainThread]: Resource report: {"command_name": "test", "command_success": true, "command_wall_clock_time": 7.9402094, "process_in_blocks": "1216", "process_kernel_time": 0.635714, "process_mem_max_rss": "284496", "process_out_blocks": "8448", "process_user_time": 4.766868}
+[0m17:00:12.062253 [debug] [MainThread]: Command `dbt test` succeeded at 17:00:12.062140 after 7.94 seconds
+[0m17:00:12.062772 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e739a690>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66feaeaba0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x7a66e70cdc80>]}
+[0m17:00:12.063248 [debug] [MainThread]: Flushing usage events
+[0m17:00:12.873382 [debug] [MainThread]: An error was encountered while trying to flush usage events

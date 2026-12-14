@@ -40,13 +40,30 @@ models:
       - name: PEER_RELATIONSHIP
         tests:
           - accepted_values:
-              values: ['SISTER_STORE', 'COMPETITOR_STORE']
+              arguments:
+                values: ['SISTER_STORE', 'COMPETITOR_STORE']
       - name: CANNIBALIZATION_SEVERITY_TIER
         tests:
           - accepted_values:
-              values:
-                - HIGH_SISTER_CANNIBALIZATION
-                - MODERATE_SISTER_CANNIBALIZATION
-                - HIGH_COMPETITOR_PRESSURE
-                - MODERATE_COMPETITOR_PRESSURE
-                - LOW_OVERLAP
+              arguments:
+                values:
+                  - HIGH_SISTER_CANNIBALIZATION
+                  - MODERATE_SISTER_CANNIBALIZATION
+                  - HIGH_COMPETITOR_PRESSURE
+                  - MODERATE_COMPETITOR_PRESSURE
+                  - LOW_OVERLAP
+
+  - name: mart_store_cannibalization_summary
+    description: "Store-day cannibalization summary mart aggregated from fct_spatial_cannibalization."
+    columns:
+      - name: EVENT_DATE
+        tests:
+          - not_null
+      - name: STORE_ID
+        tests:
+          - not_null
+      - name: STORE_EXPOSURE_STATUS
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['CRITICAL_EXPOSURE', 'ELEVATED_EXPOSURE', 'NORMAL_EXPOSURE']
