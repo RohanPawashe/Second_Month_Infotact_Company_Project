@@ -23,3 +23,39 @@
 ├── tests/
 │   └── test_elt_pipeline.py    # Unit & integration tests for Spark transformations
 └── requirements.txt
+
+# Spatial Cannibalization Analytics Pipeline
+
+End-to-end spatial cannibalization pipeline built with **PySpark**, **Parquet**, **Snowflake** (`SPATIAL_ANALYTICS.CORE`), **dbt**, and **Apache Airflow**.
+
+## Architecture Overview
+
+1. **Spatial Processing (`spark/jobs/spatial_cannibalization.py`)**: Processes GPS pings into zoned trajectories and spatial overlap metrics in Parquet format.
+2. **Snowflake Warehouse (`snowflake/ddl/`)**: Stores raw fact data (`SPATIAL_CANNIBALIZATION_FACT`) clustered by `(EVENT_DATE, H3_INDEX_RES8)`.
+3. **dbt Transformation & Testing (`dbt/models/marts/`)**:
+   - `fct_spatial_cannibalization`: Incremental merge mart classifying sister-store and competitor cannibalization severity tiers.
+   - `mart_store_cannibalization_summary`: Store-day rollup summarizing peer exposure and cannibalization intensity.
+4. **Orchestration & Monitoring (`airflow/dags/`, `snowflake/monitoring/`)**: Daily Airflow DAG and post-pipeline partition pruning/clustering audits.
+
+## Repository Structure
+
+```text
+├── airflow/
+│   └── dags/
+│       └── spatial_cannibalization_dag.py
+├── dbt/
+│   ├── dbt_project.yml
+│   └── models/
+│       └── marts/
+│           ├── fct_spatial_cannibalization.sql
+│           ├── mart_store_cannibalization_summary.sql
+│           └── schema.yml
+├── snowflake/
+│   ├── ddl/
+│   │   ├── 01_create_spatial_tables.sql
+│   │   └── 02_clustering_and_search_optimization.sql
+│   └── monitoring/
+│       └── partition_pruning_audit.sql
+└── spark/
+    └── jobs/
+        └── spatial_cannibalization.py
