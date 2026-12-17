@@ -32,6 +32,15 @@ Week 3 was a spatial audit and memory check:
   (ST_DistanceSpheroid), so I'm not just trusting the polygon
 - recorded time, peak heap memory and disk spill for each run
 
+Week 4 was data integrity checks for morning and evening traffic:
+- the shared ping data only covers 08:02 to 14:21 on one day, so there was no
+  evening traffic to check. I wrote a separate generator for 5 days of commute
+  pings with a morning peak (7-9) and an evening peak (17-19)
+- ran the same Sedona join on it and loaded both the raw pings and the matched
+  pings into Snowflake
+- wrote 6 checks in Snowflake to make sure the peaks are still there after the
+  load and that the counts match Sedona
+
 ## How to run it
 
 Snowflake files (I ran these in Snowsight, in this order):
@@ -42,8 +51,6 @@ Snowflake files (I ran these in Snowsight, in this order):
 5. load_stores.sql - upload stores.csv to the stage first
 6. validation_queries.sql
 
-python spatial\spatial_audit.py
-
 Sedona scripts, run from the repo root:
 ```
 python spatial\sedona_session.py
@@ -51,11 +58,24 @@ python spatial\load_data.py
 python spatial\catchments.py
 python spatial\spatial_join.py
 python spatial\export_store_pings.py
+python spatial\spatial_audit.py
 ```
 The last one writes the output to data/store_pings/.
 
 After that, run snowflake/load_store_pings.sql. It creates RAW.SPATIAL_STAGE.
 Upload the parquet from data/store_pings/ into it, then run the rest of the file.
+
+Week 4 files, in this order:
+```
+python spatial\generate_commute_pings.py
+python spatial\export_commute_store_pings.py
+```
+The first one writes data/commute_pings.parquet and the second one writes
+data/commute_store_pings/. Then run snowflake/load_commute_pings.sql. Run the
+part that creates the stages and tables first, upload commute_pings.parquet to
+RAW.COMMUTE_STAGE and the parquet from data/commute_store_pings/ to
+RAW.COMMUTE_SPATIAL_STAGE, then run the rest. After that run
+snowflake/daypart_integrity_checks.sql one check at a time.
 
 ## Setup notes
 
@@ -128,6 +148,49 @@ Driver memory was set to 2 GB (2048 MB heap). My results:
 - Seconds and peak heap change a little on every run. The counts stay the same
   because the random pings use a fixed seed.
 
+## Morning vs evening checks (Week 4)
+
+The commute data has 500 devices over 5 days (7 to 11 Dec 2026). Each device
+has one store near home and one near work, so it shows up near the first one
+in the morning and the second one in the evening. The dayparts are the same as
+the dbt macro: Morning Rush 7-9, Lunch Peak 12-14, Evening Rush 17-19, the rest
+is Off-Peak.
+
+snowflake/daypart_integrity_checks.sql has 6 checks. All of them passed:
+
+| # | Check | Result |
+|---|-------|--------|
+| 1 | Row counts: 100,155 raw pings and 40,276 store pings | PASS |
+| 2 | No duplicate store pings | PASS |
+| 3 | The 6 busiest hours are 7, 8, 9, 17, 18, 19 (so no timezone shift) | PASS |
+| 4 | Every store has a morning and evening peak at least 2x off-peak | PASS (8/8) |
+| 5 | Every day has a morning and evening peak at least 2x off-peak | PASS (5/5) |
+| 6 | Snowflake ST_DWITHIN 500m recount matches Sedona within 1% | PASS (8/8) |
+
+Store pings by daypart:
+
+| Store | Morning | Lunch | Evening | Off-Peak |
+|-------|---------|-------|---------|----------|
+| S001 | 2507 | 650 | 2247 | 73 |
+| S002 | 2186 | 758 | 2358 | 98 |
+| S003 | 1899 | 732 | 2305 | 74 |
+| S004 | 1994 | 679 | 2146 | 86 |
+| S005 | 2098 | 550 | 1710 | 82 |
+| S006 | 1985 | 665 | 2128 | 85 |
+| S007 | 2266 | 659 | 2020 | 93 |
+| S008 | 2327 | 687 | 2027 | 102 |
+
+- These numbers are the same in Sedona and in Snowflake.
+- In check 6 the biggest difference is 2 pings, for the same edge reason as
+  Week 2.
+- S001 and S008 are less than 1 km apart, so their 500m areas overlap and some
+  pings count for both. That overlap is the kind of cannibalization the project
+  is about.
+- The data is synthetic and I put the peaks into the generator myself. So the
+  checks don't prove anything about real Pune traffic. They prove that the
+  peaks survive the Sedona join and the Snowflake load without being shifted,
+  lost or doubled.
+
 ## For the dbt side
 
 The table to use is GEOPULSE_DB.STAGING.STORE_PINGS (1076 rows, warehouse
@@ -139,9 +202,10 @@ LONGITUDE, PING_GEO, CATCHMENT_RADIUS_M, SOURCE_FILE, LOADED_AT
 
 STAGING.PINGS and STAGING.STORES are also there if you need the raw data.
 
-One thing to know: right now the pings only cover 15 Nov 2026, 08:02 to 14:21,
-so there's no evening data yet. That's because of how the generator is set,
-not because of the load.
+STORE_PINGS only covers 15 Nov 2026, 08:02 to 14:21, so it has no evening data.
+For morning vs evening work use STAGING.COMMUTE_STORE_PINGS instead. It has the
+same columns, 40,276 rows and 5 days with both peaks. STAGING.COMMUTE_PINGS has
+all 100,155 commute pings.
 
 ## Other
 - No credentials in the repo. Ask me if you need the connection details.
