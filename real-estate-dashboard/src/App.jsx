@@ -4,10 +4,10 @@ import Dashboard from './components/Dashboard'
 
 function App() {
   return (
-    <div className="min-h-screen flex">
+    <div className="min-h-screen flex flex-col md:flex-row">
       <Sidebar />
 
-      <div className="flex-1">
+      <div className="flex-1 min-w-0">
         <Header />
         <Dashboard />
       </div>
