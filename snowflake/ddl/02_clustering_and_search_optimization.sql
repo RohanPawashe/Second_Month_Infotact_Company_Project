@@ -1,0 +1,10 @@
+-- Cluster on temporal date first, then H3 spatial index for range and cell pruning
+ALTER TABLE RETAIL_SPATIAL_DW.ANALYTICS.FCT_STORE_CANNIBALIZATION
+CLUSTER BY (EVENT_DATE, H3_INDEX_RES8);
+
+-- Keep Automatic Clustering active as new partitions arrive
+ALTER TABLE RETAIL_SPATIAL_DW.ANALYTICS.FCT_STORE_CANNIBALIZATION RESUME RECLUSTER;
+
+-- Enable Search Optimization on equality filters and geospatial predicates (Enterprise+ edition)
+ALTER TABLE RETAIL_SPATIAL_DW.ANALYTICS.FCT_STORE_CANNIBALIZATION
+ADD SEARCH OPTIMIZATION ON EQUALITY(STORE_ID, COMPETITOR_OR_SISTER_STORE_ID, H3_INDEX_RES8), GEO(STORE_GEOGRAPHY);
