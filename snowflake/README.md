@@ -69,6 +69,7 @@ Week 4 files, in this order:
 ```
 python spatial\generate_commute_pings.py
 python spatial\export_commute_store_pings.py
+python spatial\check_dayparts_local.py
 ```
 The first one writes data/commute_pings.parquet and the second one writes
 data/commute_store_pings/. Then run snowflake/load_commute_pings.sql. Run the
@@ -76,6 +77,9 @@ part that creates the stages and tables first, upload commute_pings.parquet to
 RAW.COMMUTE_STAGE and the parquet from data/commute_store_pings/ to
 RAW.COMMUTE_SPATIAL_STAGE, then run the rest. After that run
 snowflake/daypart_integrity_checks.sql one check at a time.
+If Snowflake is not available, check_dayparts_local.py runs checks 1 to 5 on
+the same parquet files with pandas and prints PASS or FAIL for each. Its
+numbers match the Snowflake results.
 
 ## Setup notes
 
