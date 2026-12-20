@@ -1,0 +1,53 @@
+-- Post-pipeline partition pruning, clustering health, and data freshness audit
+USE ROLE ACCOUNTADMIN;
+USE WAREHOUSE COMPUTE_WH;
+USE DATABASE SPATIAL_ANALYTICS;
+USE SCHEMA CORE;
+
+-- 1. Clustering information on raw fact and dbt incremental mart
+SELECT SYSTEM$CLUSTERING_INFORMATION(
+    'SPATIAL_ANALYTICS.CORE.SPATIAL_CANNIBALIZATION_FACT',
+    '(EVENT_DATE, H3_INDEX_RES8)'
+) AS raw_fact_clustering_info;
+
+SELECT SYSTEM$CLUSTERING_INFORMATION(
+    'SPATIAL_ANALYTICS.CORE.FCT_SPATIAL_CANNIBALIZATION',
+    '(EVENT_DATE, H3_INDEX_RES8)'
+) AS mart_fact_clustering_info;
+
+-- 2. Row count & date freshness check across both tables
+SELECT
+    'SPATIAL_CANNIBALIZATION_FACT' AS table_name,
+    COUNT(*) AS row_count,
+    MIN(EVENT_DATE) AS min_event_date,
+    MAX(EVENT_DATE) AS max_event_date
+FROM SPATIAL_ANALYTICS.CORE.SPATIAL_CANNIBALIZATION_FACT
+UNION ALL
+SELECT
+    'FCT_SPATIAL_CANNIBALIZATION' AS table_name,
+    COUNT(*) AS row_count,
+    MIN(EVENT_DATE) AS min_event_date,
+    MAX(EVENT_DATE) AS max_event_date
+FROM SPATIAL_ANALYTICS.CORE.FCT_SPATIAL_CANNIBALIZATION;
+
+-- 3. Recent query history partition pruning check (last 24 hours)
+SELECT
+    QUERY_ID,
+    QUERY_TEXT,
+    PARTITIONS_SCANNED,
+    PARTITIONS_TOTAL,
+    ROUND(
+        CASE WHEN PARTITIONS_TOTAL > 0
+             THEN (PARTITIONS_SCANNED::FLOAT / PARTITIONS_TOTAL::FLOAT) * 100
+             ELSE 0
+        END,
+        2
+    ) AS pct_partitions_scanned,
+    TOTAL_ELAPSED_TIME / 1000.0 AS elapsed_sec
+FROM TABLE(INFORMATION_SCHEMA.QUERY_HISTORY(
+    DATE_RANGE_START => DATEADD('hour', -24, CURRENT_TIMESTAMP())
+))
+WHERE QUERY_TEXT ILIKE '%SPATIAL_CANNIBALIZATION%'
+  AND QUERY_TYPE = 'SELECT'
+ORDER BY START_TIME DESC
+LIMIT 10;

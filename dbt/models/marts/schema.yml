@@ -1,0 +1,69 @@
+version: 2
+
+sources:
+  - name: spatial_cannibalization
+    database: SPATIAL_ANALYTICS
+    schema: CORE
+    tables:
+      - name: SPATIAL_CANNIBALIZATION_FACT
+        description: "H3 resolution-8 store-to-peer spatial cannibalization pairs loaded from PySpark Parquet output."
+        columns:
+          - name: EVENT_DATE
+            tests:
+              - not_null
+          - name: H3_INDEX_RES8
+            tests:
+              - not_null
+          - name: STORE_ID
+            tests:
+              - not_null
+          - name: COMPETITOR_OR_SISTER_STORE_ID
+            tests:
+              - not_null
+
+models:
+  - name: fct_spatial_cannibalization
+    description: "Incremental spatial cannibalization mart at (EVENT_DATE, H3_INDEX_RES8, STORE_ID, COMPETITOR_OR_SISTER_STORE_ID) grain."
+    columns:
+      - name: EVENT_DATE
+        tests:
+          - not_null
+      - name: H3_INDEX_RES8
+        tests:
+          - not_null
+      - name: STORE_ID
+        tests:
+          - not_null
+      - name: COMPETITOR_OR_SISTER_STORE_ID
+        tests:
+          - not_null
+      - name: PEER_RELATIONSHIP
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['SISTER_STORE', 'COMPETITOR_STORE']
+      - name: CANNIBALIZATION_SEVERITY_TIER
+        tests:
+          - accepted_values:
+              arguments:
+                values:
+                  - HIGH_SISTER_CANNIBALIZATION
+                  - MODERATE_SISTER_CANNIBALIZATION
+                  - HIGH_COMPETITOR_PRESSURE
+                  - MODERATE_COMPETITOR_PRESSURE
+                  - LOW_OVERLAP
+
+  - name: mart_store_cannibalization_summary
+    description: "Store-day cannibalization summary mart aggregated from fct_spatial_cannibalization."
+    columns:
+      - name: EVENT_DATE
+        tests:
+          - not_null
+      - name: STORE_ID
+        tests:
+          - not_null
+      - name: STORE_EXPOSURE_STATUS
+        tests:
+          - accepted_values:
+              arguments:
+                values: ['CRITICAL_EXPOSURE', 'ELEVATED_EXPOSURE', 'NORMAL_EXPOSURE']
