@@ -4,6 +4,18 @@ function ControlPanel() {
   const [view, setView] = useState('Overview')
   const [sortBy, setSortBy] = useState('Price')
   const [display, setDisplay] = useState('Grid')
+  const [appliedFilters, setAppliedFilters] = useState(null)
+
+  const handleApply = () => {
+    setAppliedFilters({ view, sortBy, display })
+  }
+
+  const handleReset = () => {
+    setView('Overview')
+    setSortBy('Price')
+    setDisplay('Grid')
+    setAppliedFilters(null)
+  }
 
   return (
     <div className="bg-white p-6 rounded-lg shadow mt-6">
@@ -12,7 +24,6 @@ function ControlPanel() {
       </h2>
 
       <div className="grid grid-cols-1 md:grid-cols-3 gap-4">
-
         <div>
           <label className="block mb-2 font-medium">View</label>
           <select
@@ -50,12 +61,30 @@ function ControlPanel() {
             <option>List</option>
           </select>
         </div>
-
       </div>
 
-      <p className="mt-4 text-gray-600">
-        Selected: {view} | Sort: {sortBy} | Display: {display}
-      </p>
+      <div className="flex flex-wrap gap-3 mt-5">
+        <button
+          onClick={handleApply}
+          className="bg-blue-600 text-white px-5 py-2 rounded hover:bg-blue-700"
+        >
+          Apply Filters
+        </button>
+
+        <button
+          onClick={handleReset}
+          className="bg-gray-200 text-gray-800 px-5 py-2 rounded hover:bg-gray-300"
+        >
+          Reset Filters
+        </button>
+      </div>
+
+      {appliedFilters && (
+        <p className="mt-4 text-gray-600">
+          Applied: {appliedFilters.view} | Sort: {appliedFilters.sortBy} |
+          Display: {appliedFilters.display}
+        </p>
+      )}
     </div>
   )
 }
