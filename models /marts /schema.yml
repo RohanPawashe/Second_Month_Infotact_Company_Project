@@ -1,0 +1,60 @@
+version: 2
+
+models:
+  - name: fct_device_store_movements
+    description: "Incremental fact table tracking unique device movements between stores."
+    columns:
+      - name: movement_id
+        tests:
+          - unique
+          - not_null
+      - name: device_id
+        tests:
+          - not_null
+      - name: previous_store_id
+        tests:
+          - not_null
+      - name: current_store_id
+        tests:
+          - not_null
+
+  - name: mart_store_cannibalization
+    description: "Store-pair overlap and commuter cannibalization percentage metrics."
+    columns:
+      - name: cannibalization_pair_id
+        tests:
+          - unique
+          - not_null
+      - name: source_store_id
+        tests:
+          - not_null
+      - name: target_store_id
+        tests:
+          - not_null
+      - name: cannibalization_pct
+        tests:
+          - not_null
+      - name: cannibalization_risk_level
+        tests:
+          - accepted_values:
+              values: ['High Risk', 'Moderate Risk', 'Low Risk']
+
+  - name: mart_commuter_movement_arcs
+    description: "Kepler.gl-ready movement arcs with origin and destination store coordinates."
+    columns:
+      - name: cannibalization_pair_id
+        tests:
+          - unique
+          - not_null
+      - name: origin_latitude
+        tests:
+          - not_null
+      - name: origin_longitude
+        tests:
+          - not_null
+      - name: destination_latitude
+        tests:
+          - not_null
+      - name: destination_longitude
+        tests:
+          - not_null

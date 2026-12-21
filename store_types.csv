@@ -1,0 +1,4 @@
+store_type_id,store_format,target_commuter_segment
+ST_01,Drive-Thru,Car Commuters
+ST_02,Walk-In Kiosk,Transit & Metro Commuters
+ST_03,Flagship Cafe,Mixed Foot Traffic
