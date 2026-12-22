@@ -1,0 +1,37 @@
+-- =====================================================
+-- file_format_and_stage.sql
+-- GeoPulse 
+-- File formats + internal stages for raw data files
+-- =====================================================
+
+USE ROLE ACCOUNTADMIN;
+USE WAREHOUSE COMPUTE_WH;
+USE SCHEMA GEOPULSE_DB.RAW;
+
+-- Parquet output 
+CREATE OR REPLACE FILE FORMAT GEOPULSE_DB.RAW.FF_PARQUET
+  TYPE = PARQUET;
+
+
+CREATE OR REPLACE FILE FORMAT GEOPULSE_DB.RAW.FF_CSV
+  TYPE = CSV
+  SKIP_HEADER = 1
+  FIELD_OPTIONALLY_ENCLOSED_BY = '"'
+  NULL_IF = ('', 'NULL');
+
+-- Internal stage: raw ping files upload
+CREATE STAGE IF NOT EXISTS GEOPULSE_DB.RAW.PINGS_STAGE
+  FILE_FORMAT = GEOPULSE_DB.RAW.FF_PARQUET
+  DIRECTORY = (ENABLE = TRUE)
+  COMMENT = 'Raw GPS ping files (Parquet) from Member 1';
+
+CREATE STAGE IF NOT EXISTS GEOPULSE_DB.RAW.STORES_STAGE
+  FILE_FORMAT = GEOPULSE_DB.RAW.FF_CSV
+  DIRECTORY = (ENABLE = TRUE)
+  COMMENT = 'Store location files (CSV)';
+
+SHOW STAGES IN SCHEMA GEOPULSE_DB.RAW;
+
+SELECT $1
+FROM @GEOPULSE_DB.RAW.PINGS_STAGE (FILE_FORMAT => 'GEOPULSE_DB.RAW.FF_PARQUET')
+LIMIT 5;
