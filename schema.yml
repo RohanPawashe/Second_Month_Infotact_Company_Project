@@ -1,0 +1,20 @@
+version: 2
+
+models:
+  - name: stg_stores
+    description: "Cleaned store candidate locations."
+    columns:
+      - name: store_id
+        tests:
+          - unique
+          - not_null
+
+  - name: stg_pings
+    description: "Cleaned GPS mobility pings."
+    columns:
+      - name: device_id
+        tests:
+          - not_null
+      - name: ping_timestamp
+        tests:
+          - not_null

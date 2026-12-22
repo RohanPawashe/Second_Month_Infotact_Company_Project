@@ -1,0 +1,17 @@
+version: 2
+
+exposures:
+  - name: geopulse_kepler_mobility_dashboard
+    label: GeoPulse 3D Kepler.gl Retail Mobility Dashboard
+    type: dashboard
+    maturity: high
+    description: >
+      Interactive React and Kepler.gl geospatial dashboard rendering 24-hour
+      footfall timelines, 3D H3 hexagons, and store cannibalization movement arcs
+      for commercial real estate site selection.
+    depends_on:
+      - ref('int_store_hourly_footfall')
+      - ref('int_commuter_peaks')
+      - ref('mart_store_cannibalization')
+      - ref('mart_commuter_movement_arcs')
+    

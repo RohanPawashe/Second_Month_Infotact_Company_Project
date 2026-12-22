@@ -1,0 +1,11 @@
+
+    
+    
+
+
+
+select COMPETITOR_OR_SISTER_STORE_ID
+from SPATIAL_ANALYTICS.CORE.fct_spatial_cannibalization
+where COMPETITOR_OR_SISTER_STORE_ID is null
+
+

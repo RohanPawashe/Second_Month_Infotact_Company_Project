@@ -1,0 +1,20 @@
+name: spatial_cannibalization
+version: "1.0.0"
+config-version: 2
+
+profile: spatial_cannibalization_sf
+
+model-paths: ["models"]
+test-paths: ["tests"]
+macro-paths: ["macros"]
+seed-paths: ["seeds"]
+analysis-paths: ["analyses"]
+
+clean-targets:
+  - "target"
+  - "dbt_packages"
+
+models:
+  spatial_cannibalization:
+    marts:
+      +materialized: incremental
